@@ -4,12 +4,23 @@
 
 ---
 
+## 0. Mandatory Pre-Production Questions (Ask User First!)
+Before extracting panels or writing `script.json`, the AI agent MUST ask the user:
+1. **Chapter Count:** How many chapters/episodes are we making (single episode, multi-episode batch, or combined movie)?
+2. **Chapter Size & Format:** How big should each episode be?
+   - **Tight Short / Reel (`~60–75s`):** Fast Rank-1 hook + key twists + cliffhanger
+   - **Full-Chapter Recap (`~120–220s+`):** Complete chapter depth (watching = reading the full chapter, no filler)
+   - **Long-Form Compilation:** Combined multi-chapter feature (`ffmpeg -f concat` with stripped duplicate end cards)
+
+---
+
 ## 1. Priority #1 — Rank-1 Storytelling, Hook & Cutaway Pacing
 Derived from **`TOP_RANKED_REFERENCE_The_Hero_Comes_Back_After_17_Years.mp4`** (highest priority) + **`Nebula's Civilization`** (Style 1 conversational delivery), adapted for pure manhwa visuals:
 
-1. **0:00–0:15 — Zero-Warmup `"Imagine..."` Hook (Manhwa Panels Only):**
-   - Open directly on dramatic manhwa panels with slow zoom/pan (`1.00–1.07x`).
-   - Use a 2nd-person `"Imagine..."` or high-stakes contrast hook (*"Imagine waking up..."* / *"Imagine being born on the deadliest floor..."*). Zero intro fluff.
+1. **Smart Opening Hook Rule (Episode 1 vs. Ep 2+ vs. Long-Form):**
+   - **Episode 1 / Standalone Short:** Open with the full `0:00–0:15` zero-warmup 2nd-person `"Imagine..."` premise hook directly over dramatic manhwa panels (*"Imagine waking up..."* / *"Imagine being born on the deadliest floor..."*).
+   - **Episode 2+ (Single Uploads):** Do **NOT** repeat the full world-building `"Imagine..."` hook. Use a punchy **3–5s cold-open stakes hook** (*"Last time he claimed the throne—now twenty Horned Rats just breached his core."*) and dive straight into the chapter.
+   - **Combined Long-Form Compilation (`Ch 1–10+`):** Use the `"Imagine..."` hook **once at `0:00` only**. Bridge chapters seamlessly with a white-flash/dark transition and subtle chapter badge—never repeat intros mid-movie.
 2. **Every 12–20s — Commentary & Twist Beats (Replacing Human Cutaways with Reaction/Context Panels):**
    - Where a talking-head video would cut to a human presenter (setup/who-is-he, mid-story twist, boss/challenger intro, final punchline), **keep the exact same commentary energy, deictic pointing, and pacing**, but display **clean, expressive manhwa character/reaction/lore panels** instead of a human face.
    - Use deictic visual pointing (`"this dude right here"`, `"look at what happens next"`, `"the big thing here is"`).
