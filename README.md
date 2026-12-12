@@ -14,7 +14,8 @@
 If you are an AI agent tasked with **creating or editing a TomatoMan manga/manhwa explainer video**, read these files in `Style Reference/` **before doing anything else**:
 1. **[`Style Reference/TOMATOMAN_MASTER_SKILL_README.md`](Style%20Reference/TOMATOMAN_MASTER_SKILL_README.md)** — Complete production blueprint (pre-production questions, Rank-1 storytelling & smart hook rules, zero-human pure-manhwa policy, cropping, `drawPlate()` anti-blur glowing borders, transitions/VFX, Style-1 English voice, 4-layer sound/SFX locations, subtitles, and QA/offload).
 2. **[`Style Reference/VOICE_PREFERENCES.md`](Style%20Reference/VOICE_PREFERENCES.md)** — Official English voiceover (`en-US-AndrewMultilingualNeural`, `rate="+9%"`, `pitch="-1Hz"` + FFmpeg studio-mic EQ).
-3. **[`Style Reference/TOP_RANKED_REFERENCE_The_Hero_Comes_Back_After_17_Years.mp4`](Style%20Reference/TOP_RANKED_REFERENCE_The_Hero_Comes_Back_After_17_Years.mp4)** — Priority #1 pacing & storytelling reference.
+3. **[`Style Reference/manga thumbnail reference/THUMBNAIL_MASTER_README.md`](Style%20Reference/manga%20thumbnail%20reference/THUMBNAIL_MASTER_README.md)** — Master high-CTR Thumbnail Guide (`/ThumbnailMaker`).
+4. **[`Style Reference/TOP_RANKED_REFERENCE_The_Hero_Comes_Back_After_17_Years.mp4`](Style%20Reference/TOP_RANKED_REFERENCE_The_Hero_Comes_Back_After_17_Years.mp4)** — Priority #1 pacing & storytelling reference.
 4. **[`assets/`](assets/)** — Shared `sfx/`, `bgm/`, `fonts/`, `overlays/`, and `files/`.
 5. **Code Template Repo:** `https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity` (`templates/manhwa-explainer/`).
 
