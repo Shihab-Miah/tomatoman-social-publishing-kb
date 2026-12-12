@@ -1,7 +1,7 @@
 # TomatoMan Voice & Audio Preferences
 
-## 1. Approved English Voice (Demo 1 — Slightly Faster)
-When switching any TomatoMan video, Reel, or Short to **English**, use this exact setup:
+## 1. Primary Default Voice — English (Demo 1, Slightly Faster)
+All new TomatoMan videos, Reels, and Shorts use **English narration** by default (Hindi voiceover retired as of 2026-12-12):
 
 - **Engine:** `edge-tts` (`$0`, free Python package)
 - **Voice:** `en-US-AndrewMultilingualNeural`
@@ -32,6 +32,5 @@ async def make_english_voice(text: str, out_wav: str):
 
 ---
 
-## 2. Hinglish / Hindi Voice Notes
-- **Current Baseline:** `hi-IN-MadhurNeural` (`rate="+7%"`, `pitch="+2Hz"`).
-- **Status:** Testing warmer/less-AI-sounding Hinglish alternatives (`en-US-AndrewMultilingualNeural`, `hi-IN-MadhurNeural` with lower pitch + studio-mic EQ, and `en-IN-PrabhatNeural`).
+## 2. Retired Hindi / Hinglish Notes
+- Hindi voiceover (`hi-IN-MadhurNeural`) is retired for new TomatoMan productions in favor of the English `en-US-AndrewMultilingualNeural` setup above.
