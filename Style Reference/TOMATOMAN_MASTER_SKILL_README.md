@@ -1,6 +1,6 @@
 # TomatoMan Master Manhwa Explainer Skill & Style Blueprint
 
-> **Single Source of Truth for AI Agents:** Load this README alongside `https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity` to produce TomatoMan `1080×1920`, `30 fps` English manhwa explainer videos. **Zero human presenters and zero AI/cartoon characters** — 100% authentic, bubble-free manhwa panels driven by Rank-1 storytelling, Style-1 English narration, anti-blur glowing viewports, and 4-layer contextual audio.
+> **Single Source of Truth for AI Agents:** Load this README alongside `https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity` (`templates/manhwa-explainer/`) to produce TomatoMan `1080×1920`, `30 fps` English manhwa explainer videos. **Zero human presenters and zero AI/cartoon characters** — 100% authentic, bubble-free manhwa panels driven by Rank-1 storytelling, Style-1 English narration, anti-blur glowing viewports, and 4-layer contextual audio.
 
 ---
 
@@ -24,37 +24,57 @@ Derived from **`TOP_RANKED_REFERENCE_The_Hero_Comes_Back_After_17_Years.mp4`** (
 2. **Every 12–20s — Commentary & Twist Beats (Replacing Human Cutaways with Reaction/Context Panels):**
    - Where a talking-head video would cut to a human presenter (setup/who-is-he, mid-story twist, boss/challenger intro, final punchline), **keep the exact same commentary energy, deictic pointing, and pacing**, but display **clean, expressive manhwa character/reaction/lore panels** instead of a human face.
    - Use deictic visual pointing (`"this dude right here"`, `"look at what happens next"`, `"the big thing here is"`).
-3. **Escalation & Final Payoff (`~60–75s` for Shorts/Reels, or full chapter depth):**
+3. **Escalation & Final Payoff:**
    - Alternate 15–22 word narrative setups with crisp 2–5 word punches (`"Number ten."`, `"Everything changed."`).
    - End on a hard visual payoff or system/cliffhanger card (like `[IMMORTALITY]` at `1:10` in the Rank-1 reference) — **never** add unrequested `"Follow for Part X"` CTAs.
 
 ---
 
-## 2. Combined Reference Animation, Transitions & Anti-Blur Engine (`src/core/lib.js`)
+## 2. Panel Extraction & Cropping Pipeline
+Use the tools in `manhuwa-explainer-video-skill-for-antigravity/templates/manhwa-explainer/tools/`:
 
-Combines the sharpest visual mechanics from all 4 reference reels with our anti-blur compositor:
+1. **Extract & Inspect Every Panel (Do Not Skip):**
+   - Local `.cbz` (offline Mihon): `python3 tools/extract_cbz.py --cbz "<file.cbz>" --out-raw ./raw --out-sheets ./sheets` (creates `160px`-overlapped strips + `5×2` `sheets/sheet_*.jpg` + pixel-ruler `sheets/ruler_*.jpg`).
+   - Web strips: `python3 tools/scrape_strips.py --url "<URL>" --out-raw ./raw --out-sheets ./sheets`.
+   - **Visually read every `sheet_*.jpg`** before writing `script.json` so no twist or visual gag is missed.
+2. **Scan Bounds Before Cropping:**
+   - Run `python3 tools/scan_bounds.py ./raw` to get exact non-white Y-bands before authoring `crops.json`.
+3. **Crop Clean, Bubble-Free Plates:**
+   - Run `python3 tools/crop_plates.py ./raw crops.json` (uses FFmpeg `lanczos` + `unsharp=5:5:0.75:3:3:0.35`).
+   - Use `crop=iw:ih:0:0` or `crop=940:ih-Y:0:Y` for full/tail crops to avoid 1px rounding errors.
+   - Keep `"To be continued..."` / title end cards near-square (`aspect > 0.78`, e.g., `940×960`).
+   - Preserve top headroom on portraits (`ir > 0.62`) so faces/eyes never clip.
+   - Inspect `review/plates_preview.jpg` to verify **zero speech-bubble edges**.
 
-### 2.1 Canvas & Encoding
+---
+
+## 3. Combined Animation, Framing & Transitions (`src/core/lib.js`, `src/shots.js`, `src/main.js`)
+
+### 3.1 Canvas & Encoding
 - **Resolution / FPS:** `1080 × 1920` (9:16), `30 fps` constant
 - **Video / Audio:** `libx264`, `yuv420p`, `-crf 18` | `aac 192k`, `48 kHz` stereo
 - **Naming:** `[Series]_Ep[N]_[Lang]_[Version]_[YYYYMMDD_HHMM].mp4`
 
-### 2.2 Anti-Blur `drawPlate()` + Glowing Border Rule (MANDATORY)
+### 3.2 Anti-Blur `drawPlate()` + Glowing Border Rule (MANDATORY)
 - **Tall Strips (`ir = w / h <= 0.78`):** Full-bleed cover-fit, zoom strictly capped at **`<= 1.07x`**.
 - **Short / Wide Cropped Panels (`ir > 0.78` or height `< 1400px`):**
   - **NEVER 4× stretch vertically.**
   - Render at sharp `1:1` ink clarity inside a **floating framed viewport** centered around `y ≈ 775` (cleanly above `CAP.y = 1545`) over a darkened blurred ambient copy (`img._amb`: `blur(36px) brightness(0.28) saturate(1.25)`).
-  - Frame has a **5px glowing colored rim border (`ember` / `cyan` / `redBright` / `gold`)** and drop shadow. Zoom capped within `0.92–1.06x`.
-- **Cropping:** Run `tools/scan_bounds.py` first; crop with FFmpeg `lanczos` + `unsharp=5:5:0.75:3:3:0.35`. Preserve top headroom on portraits (`ir > 0.62`).
+  - Frame has a **5px glowing colored rim border (`ember`: `amber` / `cyan` / `redBright` / `gold`)** and drop shadow. Zoom capped within `0.92–1.06x`.
 
-### 2.3 Transitions & On-Screen VFX (`src/shots.js`, `src/main.js`)
-- **Rank-1 White Flash (`0:52` style):** Crisp `'white'` flash transition on major twists or challenger entrances.
-- **Context-Matched Cuts:** `'shutter'`, `'crimson'`, `'cyan'`, `'dark'` — never repeat generic `whoosh` transitions.
-- **Split-Panel & Impact Choreography:** `36` radial speed lines (`white` or `cyan`), decaying screen shake, `24` parallax dust motes, and top/bottom dark cinema vignettes.
+### 3.3 Shot Choreography (`mkPlate`) & Transitions
+- **Camera Drift:** Use `eio` (ease-in-out) for `z0 -> z1` (`<= 1.07x`), `px0 -> px1`, `py0 -> py1`.
+- **On-Screen VFX:** Top/bottom dark cinema vignettes (`#05060A`), `~24` parallax dust motes, `36` animated radial speed lines (`white` or `cyan`, `intensity: 0.35`) on action/impact beats, decaying screen shake, and impact flashes.
+- **Transitions (`trans`):** Match to scene mood—**never** repeat generic `whoosh` cuts:
+  - `'white'` — Rank-1 flash transition on major twists or challenger entrances
+  - `'shutter'` — Camera snaps, tactical cuts, sudden reveals
+  - `'crimson'` — Blood, lethal strikes, monster ambushes
+  - `'cyan'` — System HUDs, magic, power reveals
+  - `'dark'` — Time skips, ominous dread
 
 ---
 
-## 3. Official English Voice & Speaking Style (Style 1 — Locked In)
+## 4. Official English Voice & Speaking Style (Style 1 — Locked In)
 Per [VOICE_PREFERENCES.md](VOICE_PREFERENCES.md), **English (`en-US-AndrewMultilingualNeural`)** is the official default voice:
 
 - **Engine:** `edge-tts` (`$0`, with `WordBoundary` enabled)
@@ -69,19 +89,30 @@ Per [VOICE_PREFERENCES.md](VOICE_PREFERENCES.md), **English (`en-US-AndrewMultil
 
 ---
 
-## 4. Subtitles & 4-Layer Audio Mix
-- **Subtitles (`src/core/captions.js`):** `Inter-Black.otf` (`CAP = { y: 1545, size: 120, maxW: 930 }`), word/clause-synced to `words.json` with inline color highlights: `*gold` (`#FFD43B`), `~cyan` (`#4FD1E8`), `^redBright` (`#FF3344`).
-- **4-Layer Audio (`tools/mix.py`):**
+## 5. Sound Work, SFX & Where to Find Audio Assets (`tools/mix.py`)
+- **4-Layer Ducked Mix (`python3 tools/mix.py .`):**
   1. Narration (`-18 dB`)
-  2. Upbeat/cinematic music bed (`-23 dB`, ducked under speech)
+  2. Upbeat/cinematic score (`-23 dB`, ducked under speech)
   3. Evolving room/cavern ambience (`-25 dB`)
-  4. 17 contextual SFX cues + `earshot` foley stems (`sfx_bank/`)
+  4. Context-matched SFX cues
+- **17 Built-In Procedural SFX Cues (`mix.py`):**
+  `shutter`, `riser`, `blade`, `zap`, `bloodSlash`, `celloLow`, `stoneGrind`, `nagaBell`, `footsteps`, `swishDeep`, `slam`, `gun`, `roar`, `crunch`, `crack`, `thud`, `heartbeat`
+- **Where to Find & Generate Additional Sounds / Music:**
+  1. **Repo Sound & Music Folders:** `tomatoman-social-publishing-kb/assets/sfx/` and `tomatoman-social-publishing-kb/assets/bgm/`
+  2. **Shared Recorded-Bank Foley (`9` core `earshot` stems):** `/data/user/0/ai.antigem/files/home/.gemini/antigravity-cli/scratch/dungeon-odyssey-manhwa-series/sfx_bank/`
+  3. **Generate New Offline Foley (`earshot`):** Use `earshot make "<sound description>" -o sfx.wav` (see `~/.gemini/config/skills/earshot/SKILL.md`), or place custom `.wav` stems in `data/earshot_sfx/`.
 
 ---
 
-## 5. Production & QA Checklist
-1. Extract & visually read all `5×2` contact sheets before writing `script.json`.
-2. Write script in **Style 1** (2nd-person hook, deictic pointing, Rank-1 commentary beats over manhwa panels, tight `~0.15–0.25s` pauses).
-3. Synthesize & master audio first (`tts.py` + studio-mic EQ), then build `src/shots.js` synced to `L(i)` / `Wd()`.
-4. Inspect `review/all.jpg` + full-res sample frames (verify zero speech bubbles, zero stretched blur, glowing borders intact, captions clear at `y = 1545`).
-5. Render via `OP.renderAll({ q: 0.92, concurrency: 4 })`, encode `libx264 -crf 18`, verify with `ffprobe`, and offload final MP4 to `/sdcard/Download/<project-name>/`.
+## 6. Subtitles (`src/core/captions.js`)
+- **Font & Placement:** `Inter-Black.otf` (`CAP = { y: 1545, size: 120, maxW: 930 }`), synced 1:1 to `data/words.json`.
+- **Word Highlights:** `*word` → `gold` (`#FFD43B`), `~word` → `cyan` (`#4FD1E8`), `^word` → `redBright` (`#FF3344`).
+
+---
+
+## 7. WebView Rendering, QA & Offload (`tools/server_render.mjs`)
+1. Run `termux-wake-lock 2>/dev/null` and start `PORT=18775 node tools/server_render.mjs serve` (avoid port `8767`).
+2. Open `http://127.0.0.1:18775/index.html?capture=1` (`browser_lock` on), push `OP.cues()` to `/api/cues`, run `python3 tools/mix.py .`.
+3. Capture sample frames (`POST /api/sheetframe/:i`) -> `node tools/server_render.mjs sheet 11` -> visually inspect `review/all.jpg` + full-res frames before full capture.
+4. Run `OP.renderAll({ q: 0.92, concurrency: 4 })` once and wait for `review/frames_done.flag`.
+5. Encode `node tools/server_render.mjs encode [Name]_V[Version]_[YYYYMMDD_HHMM].mp4`, verify streams with `ffprobe`, move verified MP4 to `/sdcard/Download/<project-name>/`, and clean intermediate `renders/`, `data/*.wav`, `data/tts_cache/`.
