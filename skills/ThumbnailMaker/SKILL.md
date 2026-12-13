@@ -20,7 +20,9 @@ Read:
 - **Arrow & Badge:** Smooth Bezier curved yellow/red arrow pointing **directly at the main protagonist** + mandatory top-right red **`EPISODE XX`** pill badge (white border).
 
 ## Step 3: Mandatory Visual QA & Output Location
-1. Visually inspect the rendered thumbnail with `read_file` and verify **BOTH eyes/eyebrows** of the bottom character sit 100% clear below the hook text (shift panel down if text touches eyes/forehead!).
+1. Visually inspect the rendered thumbnail with `read_file` and verify:
+   - **BOTH eyes/eyebrows** of the bottom character sit 100% clear below the hook text (shift panel down if text touches eyes/forehead!).
+   - On `16:9` side-by-side thumbnails, **all characters and mascots stay fully visible** in their own horizontal zones without being covered or half-faded by an overlapping adjacent panel.
 2. Save inside `/sdcard/Download/<series-slug>/EpXX_<Title>/` as:
    - `EpXX_Thumbnail_Reels_9x16.jpg` (`1080×1920`)
    - `EpXX_Thumbnail_YouTube_16x9.jpg` (`1280×720`)

@@ -25,6 +25,8 @@
    - Draw a smooth Bezier-curved yellow (or red) arrow with a thick black outline pointing **directly at the main protagonist**—never accidentally aim at a side mascot or empty corner.
 7. **Always Include the Episode Number Badge:**
    - Place a crisp red **`EPISODE XX`** pill badge (white border, bold `Inter-Black`, `((•)) LIVE` style) at the top-right corner so viewers immediately recognize the series episode.
+8. **`16:9` Wide Thumbnail Character Separation (No Overlap):**
+   - When compositing side-by-side panels for `16:9` (`1280×720`), keep every key character and mascot inside their own non-overlapping horizontal safe zone (use a tighter center blend `~60–90px` or explicit character offset) so an adjacent panel never covers or half-fades a character's face, ears, or body.
 
 ---
 
