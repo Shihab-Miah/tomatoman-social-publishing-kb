@@ -43,5 +43,7 @@
 
 ## 3. Standard Thumbnail Specs & Naming
 - **Shorts / Reels / Facebook Vertical Cover (`9:16`):** `1080 × 1920` JPEG (`quality=95`), saved as `EpXX_Thumbnail_Reels_9x16.jpg` inside `/sdcard/Download/<series-slug>/EpXX_<Title>/`
+- **TikTok-Safe Vertical Cover (`9:16`):** `1080 × 1920` JPEG (`quality=95`), saved as `EpXX_Thumbnail_TikTok_9x16.jpg` inside the same episode folder. Keep all faces, hook text, and `EPISODE XX` badge (`x_pad=115`, `y=265`) inside TikTok's `3:4` profile-grid safe zone (`y=240..1680`) with darkened `180px` top / `340px` bottom feed UI margins.
 - **YouTube Long-Form Cover (`16:9`):** `1280 × 720` JPEG (`quality=95`), saved as `EpXX_Thumbnail_YouTube_16x9.jpg` inside the same episode folder
-- **Mandatory Visual QA:** Always open the rendered JPEG with `read_file` and verify: (1) authentic un-distorted faces, (2) both eyes visible below text, (3) zero white strips/bubbles, (4) smooth feathered blend, (5) arrow points at MC, (6) `EPISODE XX` badge crisp and unclipped.
+- **SEO & Keywords File:** Save `EpXX_SEO_Facebook_IG_YouTube_TikTok.txt` alongside the thumbnails (prioritizing viral search keywords + natural keyword-rich captions over excessive hashtags).
+- **Mandatory Visual QA:** Always open every rendered JPEG with `read_file` and verify: (1) authentic un-distorted faces, (2) both eyes visible below text, (3) zero white strips/bubbles, (4) smooth feathered blend, (5) `EPISODE XX` badge crisp and unclipped.
