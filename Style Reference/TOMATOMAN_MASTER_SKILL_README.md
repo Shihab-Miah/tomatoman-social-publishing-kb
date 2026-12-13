@@ -55,12 +55,19 @@ Use the tools in `manhuwa-explainer-video-skill-for-antigravity/templates/manhwa
 - **Video / Audio:** `libx264`, `yuv420p`, `-crf 18` | `aac 192k`, `48 kHz` stereo
 - **Naming:** `[Series]_Ep[N]_[Lang]_[Version]_[YYYYMMDD_HHMM].mp4`
 
-### 3.2 Anti-Blur `drawPlate()` + Glowing Border Rule (MANDATORY)
-- **Tall Strips (`ir = w / h <= 0.78`):** Full-bleed cover-fit, zoom strictly capped at **`<= 1.07x`**.
-- **Short / Wide Cropped Panels (`ir > 0.78` or height `< 1400px`):**
+- **Pipeline Mode:** ALWAYS use the **Full AI-Assisted Pipeline** (`5×2` `sheets/`, `plates_preview.jpg` QA, custom `src/shots.js` with `Wd()` word-locked cuts, `review/all.jpg` QA, post-encode QA). Never use Zero-Waste mode.
+- **Context Management:** Produce **1 Episode per Fresh Chat** to prevent 99% context compaction drift, and always update `SERIES_CONTEXT.md` + `BUILD_MANIFEST.md` on disk at completion.
+
+### 3.2 Anti-Blur `drawPlate()` + Tall Full-Bleed vs. Boxed Rule (MANDATORY)
+- **Tall / Full-Body / Spacious Panels (`ir <= 0.62` or `forceFull: true`):** Render **full-bleed edge-to-edge (NO rectangular box)**, zoom capped at **`<= 1.07x`**. Never crop a tall full-body scene into a square box that slices off heads/bodies.
+- **Small / Tight / Square-ish Crops (`ir > 0.62` or height `< 1400px`, `forceFull: false`):**
   - **NEVER 4× stretch vertically.**
   - Render at sharp `1:1` ink clarity inside a **floating framed viewport** centered around `y ≈ 775` (cleanly above `CAP.y = 1545`) over a darkened blurred ambient copy (`img._amb`: `blur(36px) brightness(0.28) saturate(1.25)`).
   - Frame has a **5px glowing colored rim border (`ember`: `amber` / `cyan` / `redBright` / `gold`)** and drop shadow. Zoom capped within `0.92–1.06x`.
+
+### 3.2b Word-for-Word Spoken Subtitles & `Wd()` Shot Locks (MANDATORY)
+- `script.json` `caps` MUST match the **exact spoken words** of `text` 1-to-1 (only adding `*gold`, `~cyan`, `^redBright` tags) so `captions.js` word-lookup locks every chunk to the exact millisecond spoken.
+- Lock shot cuts in `src/shots.js` with **`Wd(word, line)`** from `core/timing.js` so every visual beat switches on the exact spoken word.
 
 ### 3.3 Shot Choreography (`mkPlate`) & Transitions
 - **Camera Drift:** Use `eio` (ease-in-out) for `z0 -> z1` (`<= 1.07x`), `px0 -> px1`, `py0 -> py1`.
@@ -79,11 +86,11 @@ Per [VOICE_PREFERENCES.md](VOICE_PREFERENCES.md), **English (`en-US-AndrewMultil
 
 - **Engine:** `edge-tts` (`$0`, with `WordBoundary` enabled)
 - **Voice:** `en-US-AndrewMultilingualNeural`
-- **Rate / Pitch:** `rate="+9%"`, `pitch="-1Hz"`
+- **Rate / Pitch:** `rate="+12%"`, `pitch="-1Hz"` (energetic, crisp delivery without rushing)
 - **FFmpeg Studio-Mic Mastering (`48 kHz` mono):**
   ```bash
   ffmpeg -y -i raw.mp3 \
-    -af "highpass=f=75,lowshelf=g=3:f=140:w=0.7,equalizer=f=3500:width_type=q:width=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9" \
+    -af "highpass=f=75,lowshelf=g=3:f=140:w=0.7,equalizer=f=3500:width_type=q:width=1.2:g=2,treble=g=1.5:f=6000,acompressor=threshold=-20dB:ratio=3:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9" \
     -ac 1 -ar 48000 mastered.wav
   ```
 
