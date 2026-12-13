@@ -99,9 +99,10 @@ Per [VOICE_PREFERENCES.md](VOICE_PREFERENCES.md), **English (`en-US-AndrewMultil
 ## 5. Sound Work, SFX & Where to Find Audio Assets (`tools/mix.py`)
 - **4-Layer Ducked Mix (`python3 tools/mix.py .`):**
   1. Narration (`-18 dB`)
-  2. Upbeat/cinematic score (`-23 dB`, ducked under speech)
+  2. **Unique vibe-matched score per episode (`-20 dB`, ducked under speech)** — NEVER reuse the previous episode's melody/rhythm; vary tempo, chords, and timbre to match the chapter's mood.
   3. Evolving room/cavern ambience (`-25 dB`)
   4. Context-matched SFX cues
+- **Multi-Strip Tall Characters:** If a tall character/scene spans two `extract_cbz.py` strips, stitch them seamlessly at the exact overlap and fit inside `1080×1920` so no head, limb, or body part is ever cut off.
 - **17 Built-In Procedural SFX Cues (`mix.py`):**
   `shutter`, `riser`, `blade`, `zap`, `bloodSlash`, `celloLow`, `stoneGrind`, `nagaBell`, `footsteps`, `swishDeep`, `slam`, `gun`, `roar`, `crunch`, `crack`, `thud`, `heartbeat`
 - **Where to Find & Generate Additional Sounds / Music:**
