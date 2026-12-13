@@ -12,7 +12,11 @@
 - **Word-for-Word Subtitles & Shot Locks:** `caps` in `script.json` MUST match `text` 1-to-1; shot cuts in `src/shots.js` MUST use `Wd(word, line)` and active `FX` keys in `tools/mix.py`.
 - **Tall Full-Bleed vs. Boxed Crops:** Small/tight crops (`ir > 0.62`, `forceFull: false`) → glowing boxed viewport. Tall/full-body/spacious panels → keep full height and use `forceFull: true` (edge-to-edge, NO box).
 
-## 3. Active Series Manifests (Synced Copies)
+## 3. YouTube Official API Publishing (Ready)
+- Guide: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/youtube/youtube-api-automation.md`
+- Script: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/youtube/yt_api_upload.py` (uses `/sdcard/Download/youtube-api-credentials/{client_secret.json,token.json}`, channel `TomatoMan` `UC-PfkUbeo-9fxvfgGcjZ5jg`)
+
+## 4. Active Series Manifests (Synced Copies)
 - **Solo Farming In The Tower:**
   - `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/assets/files/solo-farming-in-the-tower/SERIES_CONTEXT.md`
   - `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/assets/files/solo-farming-in-the-tower/BUILD_MANIFEST.md`
