@@ -56,7 +56,7 @@ Use the tools in `manhuwa-explainer-video-skill-for-antigravity/templates/manhwa
 - **Naming:** `[Series]_Ep[N]_[Lang]_[Version]_[YYYYMMDD_HHMM].mp4`
 
 - **Pipeline Mode:** ALWAYS use the **Full AI-Assisted Pipeline** (`5×2` `sheets/`, `plates_preview.jpg` QA, custom `src/shots.js` with `Wd()` word-locked cuts, `review/all.jpg` QA, post-encode QA). Never use Zero-Waste mode.
-- **Context Management:** Produce **1 Episode per Fresh Chat** to prevent 99% context compaction drift, and always update `SERIES_CONTEXT.md` + `BUILD_MANIFEST.md` on disk at completion.
+- **Context & Chapter Log Management:** Produce **1 Episode per Fresh Chat** (or clean `/compact` between episodes) to prevent compaction drift. Always read `<manga-source-dir>/SERIES_CHAPTER_LOG.md` before planning so you never repeat chapters/pages when merging chapters for `> 3 min` long-form episodes, and always update `SERIES_CHAPTER_LOG.md`, `SERIES_CONTEXT.md`, and `BUILD_MANIFEST.md` at completion.
 
 ### 3.2 Anti-Blur `drawPlate()` + Tall Full-Bleed vs. Boxed Rule (MANDATORY)
 - **Tall / Full-Body / Spacious Panels (`ir <= 0.62` or `forceFull: true`):** Render **full-bleed edge-to-edge (NO rectangular box)**, zoom capped at **`<= 1.07x`**. Never crop a tall full-body scene into a square box that slices off heads/bodies.
