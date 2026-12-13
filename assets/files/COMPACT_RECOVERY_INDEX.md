@@ -1,0 +1,19 @@
+# TomatoMan Content Manager — Compaction & Fresh-Chat Recovery Index
+
+> **MANDATORY READ BEFORE OR AFTER ANY COMPACTION:** Read this file + the active series files below to restore 100% of production rules, voice settings, framing rules, and episode progress in one step.
+
+## 1. Core Production & Voice Rules
+- Master Skill & Pipeline Blueprint: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/Style Reference/TOMATOMAN_MASTER_SKILL_README.md`
+- Voice & Audio Preferences (`en-US-AndrewMultilingualNeural`, `+12%`, `-1Hz` + studio-mic EQ + vibe-matched BGM): `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/Style Reference/VOICE_PREFERENCES.md`
+- Global `/MangaWriter` Skill: `/data/user/0/ai.antigem/files/home/.gemini/config/skills/MangaWriter/SKILL.md`
+
+## 2. Locked Production Rules (Quick Checklist)
+- **Pipeline Mode:** Full AI-Assisted Pipeline ONLY (`5×2` `sheets/`, `plates_preview.jpg`, `review/all.jpg`, post-encode QA). Never Zero-Waste mode.
+- **Word-for-Word Subtitles & Shot Locks:** `caps` in `script.json` MUST match `text` 1-to-1; shot cuts in `src/shots.js` MUST use `Wd(word, line)` and active `FX` keys in `tools/mix.py`.
+- **Tall Full-Bleed vs. Boxed Crops:** Small/tight crops (`ir > 0.62`, `forceFull: false`) → glowing boxed viewport. Tall/full-body/spacious panels → keep full height and use `forceFull: true` (edge-to-edge, NO box).
+
+## 3. Active Series Manifests (Synced Copies)
+- **Solo Farming In The Tower:**
+  - `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/assets/files/solo-farming-in-the-tower/SERIES_CONTEXT.md`
+  - `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/assets/files/solo-farming-in-the-tower/BUILD_MANIFEST.md`
+  - Live Workspace: `/data/user/0/ai.antigem/files/home/.gemini/antigravity-cli/scratch/solo-farming-in-the-tower/`
