@@ -21,8 +21,9 @@
    - Use **`#FFE135` Yellow + `#FFFFFF` White** (for hype/underdog/irony) or **White + Red** (for danger/survival), with a `14–16px` black stroke + hard drop shadow.
    - Bridge the center seam (`y ≈ 865–1015` on `1080×1920`).
    - **Mandatory Eye-Visibility QA Check:** After rendering, visually inspect the image to guarantee **BOTH eyes and eyebrows** of the bottom character sit 100% clear below the hook text. Shift the bottom panel down if text grazes their forehead/eyes!
-6. **Curved Arrow Points at the Main Human Character:**
-   - Draw a smooth Bezier-curved yellow (or red) arrow with a thick black outline pointing **directly at the main protagonist**—never accidentally aim at a side mascot or empty corner.
+6. **Curved Arrow (Optional — Vary Across Styles!):**
+   - You do **NOT** have to force the exact same split-panel + arrow layout on every episode. Rotate naturally across all 6 reference archetypes below (e.g., full-bleed crimson aura poster, confrontation + speed lines, dark-vs-bright focus, or single-word impact banner) based on the episode's strongest visual moment.
+   - When you *do* use a curved arrow, aim it cleanly at the main protagonist—and omit it on `9:16` Reels/Shorts if the composition already reads cleanly without it.
 7. **Always Include the Episode Number Badge:**
    - Place a crisp red **`EPISODE XX`** pill badge (white border, bold `Inter-Black`, `((•)) LIVE` style) at the top-right corner so viewers immediately recognize the series episode.
 8. **`16:9` Wide Thumbnail Character Separation (No Overlap):**
