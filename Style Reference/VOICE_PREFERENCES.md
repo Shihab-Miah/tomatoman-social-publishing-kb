@@ -5,7 +5,7 @@ All new TomatoMan English videos, Reels, and Shorts use **Style 1 (`en-US-Andrew
 
 - **Engine:** `edge-tts` (`$0`, free Python package)
 - **Voice:** `en-US-AndrewMultilingualNeural`
-- **Rate:** `"+9%"`
+- **Rate:** `"+12%"`
 - **Pitch:** `"-1Hz"`
 - **Audio Mastering Chain (FFmpeg `48 kHz`):**
   ```bash
@@ -28,7 +28,7 @@ import edge_tts
 
 async def make_english_voice(text: str, out_wav: str):
     raw_mp3 = "/tmp/raw_voice.mp3"
-    comm = edge_tts.Communicate(text, "en-US-AndrewMultilingualNeural", rate="+9%", pitch="-1Hz")
+    comm = edge_tts.Communicate(text, "en-US-AndrewMultilingualNeural", rate="+12%", pitch="-1Hz")
     await comm.save(raw_mp3)
     subprocess.run([
         "ffmpeg", "-y", "-i", raw_mp3,
