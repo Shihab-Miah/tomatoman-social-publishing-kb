@@ -25,8 +25,8 @@
 - **Source Covered:** `Chapter 3_bf6330.cbz` (`p000`–`p130`, 100% covered)
 
 ### Episode 4 (Merged Ch 4 + Ch 5)
-- **Status:** COMPLETED V2 (`145.67 s` / `2m 25s`, `71.12 MB`)
-- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep04_Crimson_Bear/SoloFarmingInTheTower_Ep04_English_V2.0.0_20261214_0220.mp4`
+- **Status:** COMPLETED V3 (`145.67 s` / `2m 25s`, `69.52 MB`)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep04_Crimson_Bear/SoloFarmingInTheTower_Ep04_English_V3.0.0_20261214_0255.mp4`
 - **Source Covered:** `Chapter 4_4d4be7.cbz` (`p000`–`p123`, 100% covered) + `Chapter 5_6353a5.cbz` (`p000`–`p123`, 100% covered)
 - **Key Beats Covered:** 61 days, onion torches, cave fish, yellow baby bunnies, tomato pollination, crimson bear ambush, blue cherry tomato harvest, Tower Manager awakening (`Tower Farmer (F)`), Lv. 1 stats, `+0.05 MP` tomato item, Black Dragon growl, `REFUSAL: DEATH` quest cliffhanger.
 - **Next Episode Starting Point:** **`Chapter 6` (`p000`)**
