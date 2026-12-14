@@ -29,4 +29,11 @@
 - **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep04_Crimson_Bear/SoloFarmingInTheTower_Ep04_English_V3.0.0_20261214_0255.mp4`
 - **Source Covered:** `Chapter 4_4d4be7.cbz` (`p000`–`p123`, 100% covered) + `Chapter 5_6353a5.cbz` (`p000`–`p123`, 100% covered)
 - **Key Beats Covered:** 61 days, onion torches, cave fish, yellow baby bunnies, tomato pollination, crimson bear ambush, blue cherry tomato harvest, Tower Manager awakening (`Tower Farmer (F)`), Lv. 1 stats, `+0.05 MP` tomato item, Black Dragon growl, `REFUSAL: DEATH` quest cliffhanger.
-- **Next Episode Starting Point:** **`Chapter 6` (`p000`)**
+- **Next Episode Starting Point:** **`Chapter 7` (`p000`)**
+
+### Episode 5
+- **Status:** COMPLETED (`74.07 s`, `44.58 MB`, `mean_volume: -15.6 dB`)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep05_Tower_Rebellion/SoloFarmingInTheTower_Ep05_English_V1.0.0_20261214_1915.mp4`
+- **Source Covered:** `Chapter 6_94efb0.cbz` (`p000`–`p148`, 100% covered)
+- **Key Beats Covered:** Blue tomato handed over -> `Sowing Lv. 1`, Piranhas clubbed to Lv. 2, `Farmer White Rabbits` species reveal, ripe magical cherry tomatoes (`+0.1 MP` x10) -> Lv. 4, summer fireworks taste, `Harvest Lv. 1` from 100-tomato quest, greedy 500-tomato demand with zero reward -> `"No, I refuse."` cliffhanger.
+- **Next Episode Starting Point:** **`Chapter 7` (`p000`)**
