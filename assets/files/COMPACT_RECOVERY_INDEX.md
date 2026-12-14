@@ -10,7 +10,9 @@
 ## 2. Locked Production Rules (Quick Checklist)
 - **Pipeline Mode:** Full AI-Assisted Pipeline ONLY (`5×2` `sheets/`, `plates_preview.jpg`, `review/all.jpg`, post-encode QA). Never Zero-Waste mode.
 - **Word-for-Word Subtitles & Shot Locks:** `caps` in `script.json` MUST match `text` 1-to-1; shot cuts in `src/shots.js` MUST use `Wd(word, line)` and active `FX` keys in `tools/mix.py`.
-- **Tall Full-Bleed vs. Boxed Crops:** Small/tight crops (`ir > 0.62`, `forceFull: false`) → glowing boxed viewport. Tall/full-body/spacious panels → keep full height and use `forceFull: true` (edge-to-edge, NO box).
+- **Tall Full-Bleed vs. Boxed Crops:** Small/tight crops (`ir > 0.78`, `forceFull: false`) → expanded `1044×1260` glowing boxed viewport (`cy = 735`). Tall/character/action panels → keep full height and use `forceFull: true` (edge-to-edge, NO box).
+- **Audio Verification (MANDATORY):** Always run `ffmpeg -hide_banner -nostats -i <mp4> -vn -af volumedetect -f null -` after every encode to confirm `mean_volume` is ~`-15 to -20 dB` (never `-91.0 dB` silent!).
+- **Active Workspace In-Progress:** `ep5/` (`/data/user/0/ai.antigem/files/home/.gemini/antigravity-cli/scratch/solo-farming-in-the-tower/ep5/`) starting from **Chapter 6 (`p000`)**.
 
 ## 3. YouTube Official API Publishing (Ready)
 - Guide: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/youtube/youtube-api-automation.md`
