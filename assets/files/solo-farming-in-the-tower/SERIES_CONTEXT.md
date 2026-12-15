@@ -21,3 +21,8 @@
 - **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep08_Lifetime_Contract/SoloFarmingInTheTower_Ep08_English_V1.0.0_20261215_2355.mp4` (`120.27 s` / `2m 00s`, `60.77 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.4 dB`)
 - **Thumbnails:** `Ep08_Thumbnail_Reels_9x16.jpg`, `Ep08_Thumbnail_TikTok_9x16.jpg`, `Ep08_Thumbnail_YouTube_16x9.jpg` + `Ep08_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 11 (`p000`–`p134`, 100%) + Chapter 12 (`p000`–`p079`, 50%). Next = **Chapter 12 `p080`**.
+
+### Episode 9 (Ch 12 Pt 2 + Ch 13)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep09_Demoted_For_This/SoloFarmingInTheTower_Ep09_English_V1.0.0_20261216_0139.mp4` (`132.10 s` / `2m 12s`, `65.36 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.6 dB`)
+- **Thumbnails:** `Ep09_Thumbnail_Reels_9x16.jpg`, `Ep09_Thumbnail_TikTok_9x16.jpg`, `Ep09_Thumbnail_YouTube_16x9.jpg` + `Ep09_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 12 (`p080`–`p158`, 100%) + Chapter 13 (`p000`–`p143`, 100%). Next = **Chapter 14 `p000`**.
