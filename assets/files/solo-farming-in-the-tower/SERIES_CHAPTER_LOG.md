@@ -43,3 +43,9 @@
 - **Source Covered:** `Chapter 7_f02fdf.cbz` (`p000`–`p134`, 100% covered) + `Chapter 8_d11afd.cbz` (`p000`–`p130`, 100% covered)
 - **Key Beats Covered:** Sejun refuses 500-tomato quest -> Black Dragon stutters apology & settles for 5 -> Day 91 Fourth Blue Moon mutates cherry tomatoes & sweet potato (`Harvest Lv. 1` maxed) -> baby bunnies burn tongues on roasted sweet potato -> sprout ban + snack bribe -> Tower Farmer Rank E -> bone skewers -> Aileen Fritani spies via crystal orb & grants `Lv. 1 Seed Store` + 1 Tower Coin -> dad rabbit flying-kicks Sejun for 1,000 carrot seeds -> giant Poison Bee lands on farm cliffhanger.
 - **Next Episode Starting Point:** **`Chapter 9` (`p000`)**
+
+### Episode 7 (Merged Ch 9 + Ch 10)
+- **Status:** COMPLETED V1.1.0 (`120.47 s` / `2m 00s`, `62.93 MB`, `mean_volume: -16.7 dB` — upgraded cinematic felt-piano + warm string-pad BGM)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep07_Warrior_Rabbit_And_Theo/SoloFarmingInTheTower_Ep07_English_V1.1.0_20261215_2238.mp4`
+- **Source Covered:** `Chapter 9_312afd.cbz` (`p000`–`p119`, 100% covered) + `Chapter 10_1ff9f0.cbz` (`p000`–`p138`, 100% covered)
+- **Next Episode Starting Point:** **All available chapters (`1`–`10`) complete** (next up: **`Chapter 11`** once downloaded).
