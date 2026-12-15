@@ -49,3 +49,10 @@
 - **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep07_Warrior_Rabbit_And_Theo/SoloFarmingInTheTower_Ep07_English_V1.1.0_20261215_2238.mp4`
 - **Source Covered:** `Chapter 9_312afd.cbz` (`p000`–`p119`, 100% covered) + `Chapter 10_1ff9f0.cbz` (`p000`–`p138`, 100% covered)
 - **Next Episode Starting Point:** **All available chapters (`1`–`10`) complete** (next up: **`Chapter 11`** once downloaded).
+
+### Episode 8 (Ch 11 + Ch 12 Pt 1)
+- **Status:** COMPLETED (`120.27 s` / `2m 00s`, `60.77 MB`, `mean_volume: -16.4 dB`, cinematic D-major/B-minor felt-piano + warm-pad BGM)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep08_Lifetime_Contract/SoloFarmingInTheTower_Ep08_English_V1.0.0_20261215_2355.mp4`
+- **Source Covered:** `Chapter 11_bfc310.cbz` (`p000`–`p134`, 100% covered) + `Chapter 12_944a4d.cbz` (`p000`–`p079`, 50% covered)
+- **Key Beats Covered:** Jelly paws cuteness overload -> 5 grilled fish -> `0.5 Tower Coin` charge -> Earth junk (`tumbler, fan, hand warmer`) exposed -> Theo's 75th-floor heartbreak (`Maril`, `Oren`, `Scaram` goblin scam) -> `25 fish/week` bribe -> `Lifetime Distribution Contract` -> `0.05` coin cherry tomato x `1,000` order cliffhanger.
+- **Next Episode Starting Point:** **`Chapter 12` (`p080`)** (followed by Chapters `13`–`20` already downloaded).
