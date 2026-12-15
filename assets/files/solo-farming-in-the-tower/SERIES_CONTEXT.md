@@ -11,3 +11,8 @@
   - **Episode 4 (`ep4/` V3.0.0 — Merged Ch 4 + Ch 5):** `/sdcard/Download/solo-farming-in-the-tower/Ep04_Crimson_Bear/SoloFarmingInTheTower_Ep04_English_V3.0.0_20261214_0255.mp4` (`145.67 s`, `69.52 MB`, `45` word-locked shots, 3-act BGM, zero white spaces, full-bleed + expanded `1044×1260` boxes) + 3 thumbnails (`Reels 9x16`, `TikTok 9x16`, `YouTube 16x9`) + `Ep04_SEO_Facebook_IG_YouTube_TikTok.txt`
   - **Episode 5 (`ep5/` V1.0.0 — Ch 6):** `/sdcard/Download/solo-farming-in-the-tower/Ep05_Tower_Rebellion/SoloFarmingInTheTower_Ep05_English_V1.0.0_20261214_1915.mp4` (`74.07 s`, `44.58 MB`, `25` word-locked shots, C-major marimba -> rebellion pulse BGM, `mean_volume: -15.6 dB`) + 3 thumbnails (`Reels 9x16`, `TikTok 9x16`, `YouTube 16x9`) + `Ep05_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Story State at End of Episode 5:** Sejun handed over the blue tomato (`Sowing Lv. 1`), farmed piranhas & ripe cherry tomatoes to Lv. 4, unlocked `Harvest Lv. 1` from a 100-tomato quest, and finally rebelled (`"No, I refuse."`) when the greedy Tower Manager demanded 500 tomatoes for zero reward.
+
+### Episode 6 (Merged Chapters 7 + 8)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep06_Dragon_And_Carrots/SoloFarmingInTheTower_Ep06_English_V1.0.0_20261215_1135.mp4` (`123.87 s` / `2m 03s`, `66.52 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.5 dB`)
+- **Thumbnails:** `Ep06_Thumbnail_Reels_9x16.jpg`, `Ep06_Thumbnail_TikTok_9x16.jpg`, `Ep06_Thumbnail_YouTube_16x9.jpg` + `Ep06_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 7 (`p000`–`p134`) + Chapter 8 (`p000`–`p130`), 100% covered. Next = **Chapter 9 `p000`**.

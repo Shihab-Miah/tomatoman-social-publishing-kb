@@ -36,4 +36,10 @@
 - **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep05_Tower_Rebellion/SoloFarmingInTheTower_Ep05_English_V1.0.0_20261214_1915.mp4`
 - **Source Covered:** `Chapter 6_94efb0.cbz` (`p000`–`p148`, 100% covered)
 - **Key Beats Covered:** Blue tomato handed over -> `Sowing Lv. 1`, Piranhas clubbed to Lv. 2, `Farmer White Rabbits` species reveal, ripe magical cherry tomatoes (`+0.1 MP` x10) -> Lv. 4, summer fireworks taste, `Harvest Lv. 1` from 100-tomato quest, greedy 500-tomato demand with zero reward -> `"No, I refuse."` cliffhanger.
-- **Next Episode Starting Point:** **`Chapter 7` (`p000`)**
+
+### Episode 6 (Merged Ch 7 + Ch 8)
+- **Status:** COMPLETED (`123.87 s` / `2m 03s`, `66.52 MB`, `mean_volume: -16.5 dB`)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep06_Dragon_And_Carrots/SoloFarmingInTheTower_Ep06_English_V1.0.0_20261215_1135.mp4`
+- **Source Covered:** `Chapter 7_f02fdf.cbz` (`p000`–`p134`, 100% covered) + `Chapter 8_d11afd.cbz` (`p000`–`p130`, 100% covered)
+- **Key Beats Covered:** Sejun refuses 500-tomato quest -> Black Dragon stutters apology & settles for 5 -> Day 91 Fourth Blue Moon mutates cherry tomatoes & sweet potato (`Harvest Lv. 1` maxed) -> baby bunnies burn tongues on roasted sweet potato -> sprout ban + snack bribe -> Tower Farmer Rank E -> bone skewers -> Aileen Fritani spies via crystal orb & grants `Lv. 1 Seed Store` + 1 Tower Coin -> dad rabbit flying-kicks Sejun for 1,000 carrot seeds -> giant Poison Bee lands on farm cliffhanger.
+- **Next Episode Starting Point:** **`Chapter 9` (`p000`)**
