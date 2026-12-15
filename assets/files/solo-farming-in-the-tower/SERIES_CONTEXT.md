@@ -1,6 +1,6 @@
 # Solo Farming In The Tower — Series Context
 
-- **Source CBZs & Chapter Log:** `/storage/emulated/0/emulated/downloads/Aqua Manga (EN)/Solo Farming In The Tower/` (`SERIES_CHAPTER_LOG.md` tracks exact chapter/strip coverage; **next up: Chapter 7 `p000`**).
+- **Source CBZs & Chapter Log:** `/storage/emulated/0/emulated/downloads/Aqua Manga (EN)/Solo Farming In The Tower/` (`SERIES_CHAPTER_LOG.md` tracks exact chapter/strip coverage; **Chapters 1–10 complete; next up: Chapter 11 once downloaded**).
 - **Offload Root:** `/sdcard/Download/solo-farming-in-the-tower/`
 - **Production Mode (LOCKED):** Full AI-Assisted Pipeline ONLY (`5×2` `sheets/`, `plates_preview.jpg` QA, `Wd()` word-locked `src/shots.js`, `review/all.jpg` QA, post-encode QA).
 - **Voice & Mastering Standard (LOCKED):** `en-US-AndrewMultilingualNeural` (`rate="+12%"`, `pitch="-1Hz"`) + FFmpeg studio-mic EQ (`+1.5 dB` treble @ `6 kHz`, `48 kHz` mono) + unique vibe-matched BGM per episode (`-20 dB`) + active `FX` cues.
@@ -15,4 +15,9 @@
 ### Episode 6 (Merged Chapters 7 + 8)
 - **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep06_Dragon_And_Carrots/SoloFarmingInTheTower_Ep06_English_V1.0.0_20261215_1135.mp4` (`123.87 s` / `2m 03s`, `66.52 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.5 dB`)
 - **Thumbnails:** `Ep06_Thumbnail_Reels_9x16.jpg`, `Ep06_Thumbnail_TikTok_9x16.jpg`, `Ep06_Thumbnail_YouTube_16x9.jpg` + `Ep06_SEO_Facebook_IG_YouTube_TikTok.txt`
-- **Coverage:** Chapter 7 (`p000`–`p134`) + Chapter 8 (`p000`–`p130`), 100% covered. Next = **Chapter 9 `p000`**.
+- **Coverage:** Chapter 7 (`p000`–`p134`) + Chapter 8 (`p000`–`p130`), 100% covered.
+
+### Episode 7 (Merged Chapters 9 + 10)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep07_Warrior_Rabbit_And_Theo/SoloFarmingInTheTower_Ep07_English_V1.0.0_20261215_2050.mp4` (`120.47 s` / `2m 00s`, `62.93 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.4 dB`, `max_volume: -1.0 dB`)
+- **Thumbnails:** `Ep07_Thumbnail_Reels_9x16.jpg`, `Ep07_Thumbnail_TikTok_9x16.jpg`, `Ep07_Thumbnail_YouTube_16x9.jpg` + `Ep07_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 9 (`p000`–`p119`) + Chapter 10 (`p000`–`p138`), 100% covered. All available chapters (`1`–`10`) complete; next = **Chapter 11** once downloaded.
