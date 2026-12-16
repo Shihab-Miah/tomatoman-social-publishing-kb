@@ -26,3 +26,8 @@
 - **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep09_Demoted_For_This/SoloFarmingInTheTower_Ep09_English_V1.0.0_20261216_0139.mp4` (`132.10 s` / `2m 12s`, `65.36 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.6 dB`)
 - **Thumbnails:** `Ep09_Thumbnail_Reels_9x16.jpg`, `Ep09_Thumbnail_TikTok_9x16.jpg`, `Ep09_Thumbnail_YouTube_16x9.jpg` + `Ep09_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 12 (`p080`–`p158`, 100%) + Chapter 13 (`p000`–`p143`, 100%). Next = **Chapter 14 `p000`**.
+
+### Episode 10 (Ch 14 + Ch 15)
+- **Output:** `/sdcard/Download/solo-farming-in-the-tower/Ep10_Tiny_Bee_Evolved/SoloFarmingInTheTower_Ep10_English_V1.0.0_20261216_1439.mp4` (`123.67 s` / `2m 03s`, `64.81 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.2 dB`)
+- **Thumbnails:** `Ep10_Thumbnail_Reels_9x16.jpg`, `Ep10_Thumbnail_TikTok_9x16.jpg`, `Ep10_Thumbnail_YouTube_16x9.jpg` + `Ep10_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 14 (`p000`–`p141`, 100%) + Chapter 15 (`p000`–`p148`, 100%). Next = **Chapter 16 `p000`**.
