@@ -152,21 +152,28 @@ def upload_video(args):
     init_res.raise_for_status()
     upload_url = init_res.headers["Location"]
 
-    chunk = 8 * 1024 * 1024
+    chunk = 2 * 1024 * 1024
     with vpath.open("rb") as fh:
         pos = 0
         while pos < fsize:
             buf = fh.read(chunk)
             end = pos + len(buf) - 1
-            r = requests.put(
-                upload_url,
-                headers={
-                    "Content-Length": str(len(buf)),
-                    "Content-Range": f"bytes {pos}-{end}/{fsize}",
-                },
-                data=buf,
-                timeout=120,
-            )
+            for attempt in range(4):
+                try:
+                    r = requests.put(
+                        upload_url,
+                        headers={
+                            "Content-Length": str(len(buf)),
+                            "Content-Range": f"bytes {pos}-{end}/{fsize}",
+                        },
+                        data=buf,
+                        timeout=180,
+                    )
+                    break
+                except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+                    if attempt == 3:
+                        raise
+                    time.sleep(2 * (attempt + 1))
             if r.status_code in (200, 201):
                 vid_data = r.json()
                 break
