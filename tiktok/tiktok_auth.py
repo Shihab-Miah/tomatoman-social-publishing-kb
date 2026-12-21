@@ -41,8 +41,9 @@ def _post_form(url: str, params: dict) -> dict:
 
 def make_auth_url() -> str:
     cfg = json.loads(CLIENT_PATH.read_text())
-    verifier = _b64url(secrets.token_bytes(32))
-    challenge = _b64url(hashlib.sha256(verifier.encode("ascii")).digest())
+    verifier = _b64url(secrets.token_bytes(40))
+    # TikTok Desktop Login Kit requires lowercase HEX SHA-256 (not base64url)
+    challenge = hashlib.sha256(verifier.encode("ascii")).hexdigest()
     state = secrets.token_urlsafe(16)
     PKCE_PATH.write_text(json.dumps({"code_verifier": verifier, "state": state}, indent=2))
     params = {
@@ -78,6 +79,8 @@ def exchange_code(raw_code: str) -> dict:
         body["code_verifier"] = pkce["code_verifier"]
 
     tok = _post_form(TOKEN_URL, body)
+    if tok.get("error") or not tok.get("access_token"):
+        raise RuntimeError(f"TikTok token exchange failed: {json.dumps(tok)}")
     tok["saved_at"] = int(time.time())
     TOKEN_PATH.write_text(json.dumps(tok, indent=2))
     PKCE_PATH.unlink(missing_ok=True)
