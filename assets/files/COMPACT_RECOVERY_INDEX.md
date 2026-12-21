@@ -14,9 +14,11 @@
 - **Audio Verification (MANDATORY):** Always run `ffmpeg -hide_banner -nostats -i <mp4> -vn -af volumedetect -f null -` after every encode to confirm `mean_volume` is ~`-15 to -20 dB` (never `-91.0 dB` silent!).
 - **Active Workspace In-Progress:** `ep5/` (`/data/user/0/ai.antigem/files/home/.gemini/antigravity-cli/scratch/solo-farming-in-the-tower/ep5/`) starting from **Chapter 6 (`p000`)**.
 
-## 3. YouTube Official API Publishing (Ready)
-- Guide: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/youtube/youtube-api-automation.md`
-- Script: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/youtube/yt_api_upload.py` (uses `/sdcard/Download/youtube-api-credentials/{client_secret.json,token.json}`, channel `TomatoMan` `UC-PfkUbeo-9fxvfgGcjZ5jg`)
+## 3. YouTube & TikTok n8n / Official API Publishing
+- YouTube Guide: `/data/data/ai.antigem/files/home/tomatoman-social-publishing-kb/youtube/youtube-api-automation.md`
+- YouTube Scripts: `youtube/yt_api_upload.py` (Termux) & `youtube/yt_n8n_upload.py` (n8n stdlib runner, `POST http://127.0.0.1:5678/webhook/yt-upload`)
+- TikTok Script & n8n Patterns: `tiktok/tiktok_n8n_upload.py` + `assets/files/N8N_WORKFLOW_PATTERNS_AND_TIKTOK.md` (`Zie619/n8n-workflows` review + TikTok `video_cover_timestamp_ms` cover rules)
+- YouTube Credentials: `/sdcard/Download/youtube-api-credentials/{client_secret.json,token.json}` (channel `TomatoMan` `UC-PfkUbeo-9fxvfgGcjZ5jg`)
 
 ## 4. Active Series Manifests (Synced Copies)
 - **Solo Farming In The Tower:**
