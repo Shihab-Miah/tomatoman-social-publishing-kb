@@ -13,3 +13,8 @@
 - **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep02_Cute_Pet_5M_Beast/TheGreatestEstateDeveloper_Ep02_English_V1.0.0_20261219_2143.mp4` (`94.77 s` / `1m 34s`, `45.60 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.3 dB`)
 - **Thumbnails:** `Ep02_Thumbnail_Reels_9x16.jpg`, `Ep02_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep02_Thumbnail_YouTube_16x9.jpg` + `Ep02_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 3 (`p000`–`p101`, 100%) + Chapter 4 (`p000`–`p089`, 100%). Next = **Chapter 5 `p000`**.
+
+### Episode 3 (Ch 5 + Ch 6)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep03_Shovel_Vs_Sword/TheGreatestEstateDeveloper_Ep03_English_V1.0.0_20261221_2059.mp4` (`96.53 s` / `1m 36s`, `49.64 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.5 dB`)
+- **Thumbnails:** `Ep03_Thumbnail_Reels_9x16.jpg`, `Ep03_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep03_Thumbnail_YouTube_16x9.jpg` + `Ep03_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 5 (`p000`–`p086`, 100%) + Chapter 6 (`p000`–`p093`, 100%). Next = **Chapter 7 `p000`**.
