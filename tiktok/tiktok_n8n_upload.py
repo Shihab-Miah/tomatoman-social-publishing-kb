@@ -67,8 +67,13 @@ def run(payload: dict) -> dict:
             cover_ts_ms = 0
 
     fsize = upload_path.stat().st_size
-    chunk_size = min(10 * 1024 * 1024, fsize)
-    total_chunks = max(1, (fsize + chunk_size - 1) // chunk_size)
+    if fsize <= 64 * 1024 * 1024:
+        chunk_size = fsize
+        total_chunks = 1
+    else:
+        chunk_size = 10 * 1024 * 1024
+        # TikTok requires floor division; trailing bytes are appended to the final chunk
+        total_chunks = max(1, fsize // chunk_size)
 
     init_body = {
         "source_info": {
@@ -122,8 +127,9 @@ def run(payload: dict) -> dict:
 
     with upload_path.open("rb") as fh:
         pos = 0
-        while pos < fsize:
-            buf = fh.read(chunk_size)
+        for idx in range(total_chunks):
+            read_len = (fsize - pos) if idx == total_chunks - 1 else chunk_size
+            buf = fh.read(read_len)
             end = pos + len(buf) - 1
             uc, _, uraw = _req(
                 upload_url,
@@ -134,7 +140,7 @@ def run(payload: dict) -> dict:
                     "Content-Length": str(len(buf)),
                     "Content-Range": f"bytes {pos}-{end}/{fsize}",
                 },
-                timeout=180,
+                timeout=300,
             )
             if uc not in (200, 201, 206):
                 raise RuntimeError(f"TikTok chunk upload failed ({uc}): {uraw.decode(errors='ignore')}")
