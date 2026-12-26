@@ -3,19 +3,30 @@ name: Publish Meta Reel (FB + IG)
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: "both | fb_thumb_only"
+        required: false
+        default: "both"
+      fb_video_id:
+        description: "Existing FB video/reel ID (for fb_thumb_only)"
+        required: false
+        default: ""
       video_url:
         description: "Public HTTPS URL of the 9:16 MP4 Reel"
-        required: true
+        required: false
+        default: ""
       cover_url:
         description: "Public HTTPS URL of the 9:16 cover image (optional)"
         required: false
         default: ""
       fb_caption:
         description: "Facebook Reels caption"
-        required: true
+        required: false
+        default: ""
       ig_caption:
         description: "Instagram Reels caption"
-        required: true
+        required: false
+        default: ""
 
 jobs:
   publish:
@@ -26,17 +37,39 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Download video for Facebook Reels
-        run: curl -fSL "${{ inputs.video_url }}" -o /tmp/reel.mp4 && ls -lh /tmp/reel.mp4
-      - name: Publish Facebook Reel
+      - name: Download cover image
+        if: ${{ inputs.cover_url != '' }}
+        run: curl -fSL "${{ inputs.cover_url }}" -o /tmp/cover.jpg && ls -lh /tmp/cover.jpg
+      - name: Attach thumbnail to existing Facebook Reel
+        if: ${{ inputs.mode == 'fb_thumb_only' }}
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
         run: |
-          python3 facebook/fb_api_upload.py reel \
-            --file /tmp/reel.mp4 \
-            --caption "${{ inputs.fb_caption }}"
+          python3 facebook/fb_api_upload.py thumb \
+            --video-id "${{ inputs.fb_video_id }}" \
+            --file /tmp/cover.jpg
+      - name: Download video for Facebook Reels
+        if: ${{ inputs.mode != 'fb_thumb_only' }}
+        run: curl -fSL "${{ inputs.video_url }}" -o /tmp/reel.mp4 && ls -lh /tmp/reel.mp4
+      - name: Publish Facebook Reel
+        if: ${{ inputs.mode != 'fb_thumb_only' }}
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+        run: |
+          if [ -f /tmp/cover.jpg ]; then
+            python3 facebook/fb_api_upload.py reel \
+              --file /tmp/reel.mp4 \
+              --thumbnail /tmp/cover.jpg \
+              --caption "${{ inputs.fb_caption }}"
+          else
+            python3 facebook/fb_api_upload.py reel \
+              --file /tmp/reel.mp4 \
+              --caption "${{ inputs.fb_caption }}"
+          fi
       - name: Publish Instagram Reel
+        if: ${{ inputs.mode != 'fb_thumb_only' }}
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}

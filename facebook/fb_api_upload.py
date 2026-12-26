@@ -72,7 +72,25 @@ def upload_video(file_path: Path, title: str, caption: str) -> dict:
     return r.json()
 
 
-def upload_reel(file_path: Path, caption: str, publish_state: str = "PUBLISHED") -> dict:
+def set_video_thumbnail(video_id: str, thumb_path: Path) -> dict:
+    _, token = get_creds()
+    with thumb_path.open("rb") as f:
+        r = requests.post(
+            f"{GRAPH_BASE}/{video_id}/thumbnails",
+            data={"is_preferred": "true", "access_token": token},
+            files={"source": (thumb_path.name, f, "image/jpeg")},
+            timeout=60,
+        )
+    r.raise_for_status()
+    return r.json()
+
+
+def upload_reel(
+    file_path: Path,
+    caption: str,
+    publish_state: str = "PUBLISHED",
+    thumb_path: Path | None = None,
+) -> dict:
     page_id, token = get_creds()
     file_size = file_path.stat().st_size
 
@@ -129,6 +147,9 @@ def upload_reel(file_path: Path, caption: str, publish_state: str = "PUBLISHED")
             break
         time.sleep(3)
 
+    if thumb_path and thumb_path.exists():
+        result["thumbnail"] = set_video_thumbnail(video_id, thumb_path)
+
     return result
 
 
@@ -159,7 +180,12 @@ def main() -> None:
     p_reel = sub.add_parser("reel", help="Publish a Facebook Reel (3-phase resumable)")
     p_reel.add_argument("--file", required=True, type=Path)
     p_reel.add_argument("--caption", default="")
+    p_reel.add_argument("--thumbnail", type=Path, default=None)
     p_reel.add_argument("--state", default="PUBLISHED", choices=["PUBLISHED", "DRAFT"])
+
+    p_thumb = sub.add_parser("thumb", help="Attach preferred thumbnail to an existing FB video/Reel")
+    p_thumb.add_argument("--video-id", required=True)
+    p_thumb.add_argument("--file", required=True, type=Path)
 
     p_del = sub.add_parser("delete", help="Delete a Facebook post by ID")
     p_del.add_argument("--post-id", required=True)
@@ -170,7 +196,9 @@ def main() -> None:
     elif args.cmd == "video":
         out = upload_video(args.file, args.title, args.caption)
     elif args.cmd == "reel":
-        out = upload_reel(args.file, args.caption, args.state)
+        out = upload_reel(args.file, args.caption, args.state, args.thumbnail)
+    elif args.cmd == "thumb":
+        out = set_video_thumbnail(args.video_id, args.file)
     else:
         out = delete_post(args.post_id)
 
