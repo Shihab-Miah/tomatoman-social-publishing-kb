@@ -42,6 +42,7 @@
 | YouTube | ✅ Live (Data API v3) | [`youtube/yt_api_upload.py`](../youtube/yt_api_upload.py) |
 | Facebook | ✅ Live (Graph API v27.0) | [`facebook/fb_api_upload.py`](../facebook/fb_api_upload.py) |
 | Instagram | ✅ Live (Graph API v27.0) | [`instagram/ig_api_upload.py`](../instagram/ig_api_upload.py) |
+| TikTok | ✅ Live (Sandbox Inbox API v2) | [`tiktok/tiktok_api_upload.py`](../tiktok/tiktok_api_upload.py) |
 
 ---
 

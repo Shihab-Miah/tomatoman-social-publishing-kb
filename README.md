@@ -41,6 +41,7 @@ This is a **living knowledge base** capturing everything learned while publishin
 | **YouTube** | ✅ Live (Data API v3) | [`youtube/yt_api_upload.py`](youtube/yt_api_upload.py) | [`youtube/`](youtube/) |
 | **Facebook** | ✅ Live (Graph API v27.0) | [`facebook/fb_api_upload.py`](facebook/fb_api_upload.py) | [`facebook/workflow.md`](facebook/workflow.md) |
 | **Instagram** | ✅ Live (Graph API v27.0) | [`instagram/ig_api_upload.py`](instagram/ig_api_upload.py) | [`instagram/pending-fix.md`](instagram/pending-fix.md) |
+| **TikTok** | ✅ Live (Sandbox Inbox API v2) | [`tiktok/tiktok_api_upload.py`](tiktok/tiktok_api_upload.py) | [`tiktok/workflow.md`](tiktok/workflow.md) |
 
 ### 🔐 GitHub Actions Secrets (Configured)
 
@@ -54,6 +55,8 @@ All credentials are stored securely as **GitHub Actions repository secrets** (ne
 | `FB_APP_ID` | Meta App ID (`TomatoMan Uploader`, `1966877934476890`) |
 | `YOUTUBE_CLIENT_SECRET_JSON` | YouTube Desktop OAuth 2.0 `client_secret.json` |
 | `YOUTUBE_TOKEN_JSON` | Auto-refreshing YouTube OAuth `token.json` |
+| `TIKTOK_CLIENT_SECRET_JSON` | TikTok Content Posting API `client_secret.json` |
+| `TIKTOK_TOKEN_JSON` | Auto-refreshing TikTok OAuth `token.json` (`~180d` refresh token) |
 
 ### Ep01 — Dungeon Odyssey (Published)
 
@@ -179,6 +182,11 @@ tomatoman-social-publishing-kb/
 ├── instagram/
 │   ├── ig_api_upload.py
 │   └── pending-fix.md
+├── tiktok/
+│   ├── tiktok_api_upload.py
+│   ├── tiktok_auth.py
+│   ├── tiktok_n8n_upload.py
+│   └── workflow.md
 ├── assets/
 │   └── ...
 └── templates/
