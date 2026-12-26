@@ -1,0 +1,53 @@
+name: Publish Meta Reel (FB + IG)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_url:
+        description: "Public HTTPS URL of the 9:16 MP4 Reel"
+        required: true
+      cover_url:
+        description: "Public HTTPS URL of the 9:16 cover image (optional)"
+        required: false
+        default: ""
+      fb_caption:
+        description: "Facebook Reels caption"
+        required: true
+      ig_caption:
+        description: "Instagram Reels caption"
+        required: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Download video for Facebook Reels
+        run: curl -fSL "${{ inputs.video_url }}" -o /tmp/reel.mp4 && ls -lh /tmp/reel.mp4
+      - name: Publish Facebook Reel
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+        run: |
+          python3 facebook/fb_api_upload.py reel \
+            --file /tmp/reel.mp4 \
+            --caption "${{ inputs.fb_caption }}"
+      - name: Publish Instagram Reel
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
+        run: |
+          if [ -n "${{ inputs.cover_url }}" ]; then
+            python3 instagram/ig_api_upload.py reel \
+              --url "${{ inputs.video_url }}" \
+              --cover-url "${{ inputs.cover_url }}" \
+              --caption "${{ inputs.ig_caption }}"
+          else
+            python3 instagram/ig_api_upload.py reel \
+              --url "${{ inputs.video_url }}" \
+              --caption "${{ inputs.ig_caption }}"
+          fi
