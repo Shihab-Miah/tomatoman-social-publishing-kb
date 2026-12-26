@@ -66,18 +66,8 @@ python3 facebook/fb_api_upload.py delete \
   --post-id "1507017759155793_<POST_ID>"
 ```
 
-### How to Mint a New Never-Expiring Page Token (if ever revoked)
-1. Switch Facebook to your personal admin profile (**not** the Page profile).
-2. Open **Graph API Explorer** for app `TomatoMan Uploader` (`1966877934476890`), select all 5 page/IG permissions, click **Generate Access Token → Edit settings**, and ensure **TomatoMan** + Instagram accounts are checked.
-3. Exchange the short-lived **User Token** for a 60-day User Token:
-   ```text
-   https://graph.facebook.com/v27.0/oauth/access_token?grant_type=fb_exchange_token&client_id=1966877934476890&client_secret=<APP_SECRET>&fb_exchange_token=<SHORT_LIVED_USER_TOKEN>
-   ```
-4. Query the **Page ID directly** with that 60-day User Token (because New Pages Experience Pages may not appear in `/me/accounts`):
-   ```text
-   https://graph.facebook.com/v27.0/1507017759155793?fields=id,name,access_token,instagram_business_account{id,username}&access_token=<LONG_LIVED_USER_TOKEN>
-   ```
-5. Verify via `debug_token` that `type: "PAGE"`, `is_valid: true`, and `expires_at: 0`.
+### How to Mint a New Never-Expiring Page Token (for TomatoMan or Any New Page)
+See the full step-by-step AI-agent playbook: **[`facebook/META_API_TOKEN_SETUP_GUIDE.md`](META_API_TOKEN_SETUP_GUIDE.md)** (covers finding `delegate_page.id`, switching off Page profile, `Edit settings` OAuth checkboxes, bypassing the `/me/accounts` dropdown bug, App Secret reveal, 3-step `expires_at: 0` exchange, and GitHub Actions secret setup).
 
 ---
 

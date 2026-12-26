@@ -39,7 +39,7 @@ This is a **living knowledge base** capturing everything learned while publishin
 | Platform | Status | Script | Docs |
 |----------|--------|--------|------|
 | **YouTube** | ✅ Live (Data API v3) | [`youtube/yt_api_upload.py`](youtube/yt_api_upload.py) | [`youtube/`](youtube/) |
-| **Facebook** | ✅ Live (Graph API v27.0) | [`facebook/fb_api_upload.py`](facebook/fb_api_upload.py) | [`facebook/workflow.md`](facebook/workflow.md) |
+| **Facebook** | ✅ Live (Graph API v27.0) | [`facebook/fb_api_upload.py`](facebook/fb_api_upload.py) | [`facebook/workflow.md`](facebook/workflow.md) · [**New Page Token Guide**](facebook/META_API_TOKEN_SETUP_GUIDE.md) |
 | **Instagram** | ✅ Live (Graph API v27.0) | [`instagram/ig_api_upload.py`](instagram/ig_api_upload.py) | [`instagram/pending-fix.md`](instagram/pending-fix.md) |
 | **TikTok** | ✅ Live (Sandbox Inbox API v2) | [`tiktok/tiktok_api_upload.py`](tiktok/tiktok_api_upload.py) | [`tiktok/workflow.md`](tiktok/workflow.md) |
 
@@ -176,6 +176,7 @@ tomatoman-social-publishing-kb/
 │   ├── workflow.md
 │   └── ep01-publish-log.md
 ├── facebook/
+│   ├── META_API_TOKEN_SETUP_GUIDE.md
 │   ├── fb_api_upload.py
 │   ├── workflow.md
 │   └── ep01-publish-log.md
