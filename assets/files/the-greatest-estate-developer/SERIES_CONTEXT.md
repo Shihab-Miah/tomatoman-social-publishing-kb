@@ -24,3 +24,10 @@
 - **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep04_Gravity_Magic_Crushed/TheGreatestEstateDeveloper_Ep04_English_V1.0.0_20261226_2014.mp4` (`122.93 s` / `2m 03s`, `60.67 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.8 dB`)
 - **Thumbnails:** `Ep04_Thumbnail_Reels_9x16.jpg`, `Ep04_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep04_Thumbnail_YouTube_16x9.jpg` + `Ep04_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 7 (`p000`–`p076`, 100%) + Chapter 8 (`p000`–`p086`, 100%). Next = **Chapter 9 `p000`**.
+
+
+### Episode 5 (Ch 9 + Ch 10)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep05_520_Year_Debt_Ants/TheGreatestEstateDeveloper_Ep05_English_V1.0.0_20261227_0113.mp4` (`98.33 s` / `1m 38s`, `52.10 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.2 dB`)
+- **Thumbnails:** `Ep05_Thumbnail_Reels_9x16.jpg`, `Ep05_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep05_Thumbnail_YouTube_16x9.jpg` + `Ep05_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 9 (`p000`–`p065`, 100%) + Chapter 10 (`p000`–`p091`, 100%). Next = **Chapter 11 `p000`**.
+- **Ep 6+ Render Rule:** Use **GitHub Actions Cloud Render Pipeline** (headless Chromium + `ffmpeg` on `ubuntu-latest`) to avoid phone lag.
