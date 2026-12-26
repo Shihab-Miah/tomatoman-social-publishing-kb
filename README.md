@@ -36,11 +36,24 @@ This is a **living knowledge base** capturing everything learned while publishin
 
 ## 🚀 Quick Start
 
-| Platform | Status | Docs |
-|----------|--------|------|
-| **YouTube** | ✅ Live | [`youtube/`](youtube/) |
-| **Facebook** | ✅ Live | [`facebook/`](facebook/) |
-| **Instagram** | ⏳ Pending fix | [`instagram/`](instagram/) |
+| Platform | Status | Script | Docs |
+|----------|--------|--------|------|
+| **YouTube** | ✅ Live (Data API v3) | [`youtube/yt_api_upload.py`](youtube/yt_api_upload.py) | [`youtube/`](youtube/) |
+| **Facebook** | ✅ Live (Graph API v27.0) | [`facebook/fb_api_upload.py`](facebook/fb_api_upload.py) | [`facebook/workflow.md`](facebook/workflow.md) |
+| **Instagram** | ✅ Live (Graph API v27.0) | [`instagram/ig_api_upload.py`](instagram/ig_api_upload.py) | [`instagram/pending-fix.md`](instagram/pending-fix.md) |
+
+### 🔐 GitHub Actions Secrets (Configured)
+
+All credentials are stored securely as **GitHub Actions repository secrets** (never committed to code):
+
+| Secret Name | Purpose |
+|-------------|---------|
+| `FB_PAGE_ACCESS_TOKEN` | Never-expiring Meta Page Access Token (`expires_at: 0`) for Facebook & Instagram |
+| `FB_PAGE_ID` | TomatoMan Facebook Graph API Page ID (`1507017759155793`) |
+| `IG_BUSINESS_ACCOUNT_ID` | Linked Instagram Business Account ID (`17841462135877595`, `@tomato_man_0.0`) |
+| `FB_APP_ID` | Meta App ID (`TomatoMan Uploader`, `1966877934476890`) |
+| `YOUTUBE_CLIENT_SECRET_JSON` | YouTube Desktop OAuth 2.0 `client_secret.json` |
+| `YOUTUBE_TOKEN_JSON` | Auto-refreshing YouTube OAuth `token.json` |
 
 ### Ep01 — Dungeon Odyssey (Published)
 
@@ -121,11 +134,11 @@ Before `yt_publish` will proceed, you must confirm:
 
 ### Status
 
-⏳ **Blocked** — `ig_publish_post` stalls on mobile `instagram.com` because hidden `<input type="file">` elements route to `/create/story/`.
+✅ **Live & Verified (2026-12-26)** via **Meta Graph API v27.0** using [`instagram/ig_api_upload.py`](instagram/ig_api_upload.py) and the shared never-expiring `FB_PAGE_ACCESS_TOKEN` (`@tomato_man_0.0`, IG ID `17841462135877595`).
 
-### Planned Fix
-
-Switch the AntiGem browser tab to **Desktop View** (`instagram.com` desktop) before clicking **Create → Select from computer**, OR publish via Meta Business Suite / Meta Graph API (since `@tomato_man_0.0` is linked to TomatoMan Page).
+- Supports **Image posts** and **Reels (video)** via URL or local file (auto temp-hosted on `litterbox.catbox.moe` for 1h).
+- Note: Instagram Graph API does **not** support `DELETE /{media_id}` — delete test posts manually in the IG app or Meta Business Suite.
+- Full guide: [`instagram/pending-fix.md`](instagram/pending-fix.md).
 
 ---
 
@@ -160,9 +173,11 @@ tomatoman-social-publishing-kb/
 │   ├── workflow.md
 │   └── ep01-publish-log.md
 ├── facebook/
+│   ├── fb_api_upload.py
 │   ├── workflow.md
 │   └── ep01-publish-log.md
 ├── instagram/
+│   ├── ig_api_upload.py
 │   └── pending-fix.md
 ├── assets/
 │   └── ...

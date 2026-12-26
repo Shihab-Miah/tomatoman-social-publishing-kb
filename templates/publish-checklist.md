@@ -22,29 +22,26 @@
 
 ### Publish Steps
 
-- [ ] Login verified (platform status check)
-- [ ] Video uploaded
-- [ ] Thumbnail applied
-- [ ] Caption entered
-- [ ] Hashtags added
-- [ ] Publish button clicked
-- [ ] Published status confirmed
+- [ ] Credentials/secrets loaded (`FB_PAGE_ACCESS_TOKEN`, `FB_PAGE_ID`, `IG_BUSINESS_ACCOUNT_ID`, YouTube OAuth)
+- [ ] Video uploaded (`yt_api_upload.py` / `fb_api_upload.py` / `ig_api_upload.py`)
+- [ ] Thumbnail/cover applied
+- [ ] Caption & hashtags verified
+- [ ] Published status & permalink confirmed
 
 ### Post-Publish
 
-- [ ] Video URL recorded: ________________
-- [ ] Proof screenshot taken
+- [ ] Live URL recorded: ________________
 - [ ] Share to other platforms (if applicable)
 
 ---
 
-## Ep01 Reference (Completed)
+## Platform API Status (Updated 2026-12-26)
 
-| Platform | Status | URL |
-|----------|--------|-----|
-| YouTube | ✅ Published | `https://youtube.com/shorts/9nWdE4vZvzo` |
-| Facebook | ✅ Published | Reel ID: `29712982058394644` |
-| Instagram | ⏳ Pending | Fix in progress |
+| Platform | Status | Script |
+|----------|--------|--------|
+| YouTube | ✅ Live (Data API v3) | [`youtube/yt_api_upload.py`](../youtube/yt_api_upload.py) |
+| Facebook | ✅ Live (Graph API v27.0) | [`facebook/fb_api_upload.py`](../facebook/fb_api_upload.py) |
+| Instagram | ✅ Live (Graph API v27.0) | [`instagram/ig_api_upload.py`](../instagram/ig_api_upload.py) |
 
 ---
 
