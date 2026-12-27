@@ -1,0 +1,108 @@
+name: Cloud Render & Publish Episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_url:
+        description: "Public HTTPS URL of episode .tar.gz bundle"
+        required: true
+      mp4_name:
+        description: "Output MP4 filename"
+        required: true
+      thumb_name:
+        description: "Thumbnail filename inside thumbs/ (9:16)"
+        required: true
+      yt_title:
+        description: "YouTube title"
+        required: true
+      yt_desc:
+        description: "YouTube description"
+        required: true
+      yt_tags:
+        description: "YouTube comma-separated tags"
+        required: true
+      fb_caption:
+        description: "Facebook Reels caption"
+        required: true
+      ig_caption:
+        description: "Instagram Reels caption"
+        required: true
+      publish:
+        description: "true to publish YT+FB+IG immediately"
+        required: false
+        default: "true"
+
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies & Playwright Chromium
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install playwright requests numpy scipy pillow
+          playwright install chromium
+      - name: Download and unpack episode bundle
+        run: |
+          mkdir -p /tmp/ep_work
+          curl -fSL "${{ inputs.bundle_url }}" -o /tmp/ep_bundle.tar.gz
+          tar -xzf /tmp/ep_bundle.tar.gz -C /tmp/ep_work
+          ls -la /tmp/ep_work
+      - name: Cloud Render Canvas + Encode MP4
+        run: |
+          python3 cloud_render/cloud_render.py \
+            --ep-dir /tmp/ep_work \
+            --mp4-name "${{ inputs.mp4_name }}"
+      - name: Upload MP4 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.mp4_name }}
+          path: /tmp/ep_work/renders/${{ inputs.mp4_name }}
+          retention-days: 7
+      - name: Publish to YouTube
+        if: ${{ inputs.publish == 'true' }}
+        run: |
+          mkdir -p /sdcard/Download/youtube-api-credentials || true
+          mkdir -p /tmp/yt_creds
+          cat <<'EOF' > /tmp/yt_creds/client_secret.json
+          ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          EOF
+          cat <<'EOF' > /tmp/yt_creds/token.json
+          ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          EOF
+          python3 -c "
+          import pathlib, sys
+          p = pathlib.Path('youtube/yt_api_upload.py')
+          s = p.read_text().replace('/sdcard/Download/youtube-api-credentials', '/tmp/yt_creds')
+          p.write_text(s)
+          "
+          python3 youtube/yt_api_upload.py \
+            --video "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
+            --thumbnail "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
+            --title "${{ inputs.yt_title }}" \
+            --description "${{ inputs.yt_desc }}" \
+            --tags "${{ inputs.yt_tags }}" \
+            --privacy public
+      - name: Publish to Facebook Reels
+        if: ${{ inputs.publish == 'true' }}
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+        run: |
+          python3 facebook/fb_api_upload.py reel \
+            --file "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
+            --thumbnail "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
+            --caption "${{ inputs.fb_caption }}"
+      - name: Publish to Instagram Reels
+        if: ${{ inputs.publish == 'true' }}
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
+        run: |
+          python3 instagram/ig_api_upload.py reel \
+            --file "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
+            --cover-file "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
+            --caption "${{ inputs.ig_caption }}"
