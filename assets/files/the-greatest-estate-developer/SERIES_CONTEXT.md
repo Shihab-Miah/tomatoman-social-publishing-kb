@@ -43,3 +43,8 @@
 - **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep07_Human_Dynamite_Orcs/TheGreatestEstateDeveloper_Ep07_English_V1.0.0_20261227.mp4` (`100.50 s` / `1m 40s`, `46.70 MB`, `1080×1920`, `30 fps`, `mean_volume: -16.5 dB`, rendered in GitHub Actions [Run #52108842340](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52108842340))
 - **Thumbnails:** `Ep07_Thumbnail_Reels_9x16.jpg`, `Ep07_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep07_Thumbnail_YouTube_16x9.jpg` + `Ep07_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 13 (`p000`–`p077`, 100%) + Chapter 14 (`p000`–`p087`, 100%). Next = **Chapter 15 `p000`**.
+
+### Episode 8 (Ch 15 + Ch 16)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep08_He_Baited_The_Mage/TheGreatestEstateDeveloper_Ep08_English_V1.0.0_20261227.mp4` (`102.93 s` / `1m 43s`, `50.78 MB` / `53,244,105 bytes`, `1080×1920`, `30 fps`, rendered in GitHub Actions [Run #52123016017](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52123016017))
+- **Thumbnails:** `Ep08_Thumbnail_Reels_9x16.jpg`, `Ep08_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep08_Thumbnail_YouTube_16x9.jpg` + `Ep08_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 15 (`p000`–`p086`, 100%) + Chapter 16 (`p000`–`p067`, 100%). Next = **Chapter 17 `p000`**.
