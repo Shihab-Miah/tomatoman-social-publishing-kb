@@ -1,5 +1,8 @@
 name: Cloud Render & Publish Episode
 
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
     inputs:
