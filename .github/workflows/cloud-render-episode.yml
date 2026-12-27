@@ -69,8 +69,11 @@ jobs:
           retention-days: 7
       - name: Publish to YouTube
         if: ${{ inputs.publish == 'true' }}
+        env:
+          YT_TITLE: ${{ inputs.yt_title }}
+          YT_DESC: ${{ inputs.yt_desc }}
+          YT_TAGS: ${{ inputs.yt_tags }}
         run: |
-          mkdir -p /sdcard/Download/youtube-api-credentials || true
           mkdir -p /tmp/yt_creds
           cat <<'EOF' > /tmp/yt_creds/client_secret.json
           ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
@@ -79,34 +82,35 @@ jobs:
           ${{ secrets.YOUTUBE_TOKEN_JSON }}
           EOF
           python3 -c "
-          import pathlib, sys
+          import pathlib
           p = pathlib.Path('youtube/yt_api_upload.py')
-          s = p.read_text().replace('/sdcard/Download/youtube-api-credentials', '/tmp/yt_creds')
-          p.write_text(s)
+          p.write_text(p.read_text().replace('/sdcard/Download/youtube-api-credentials', '/tmp/yt_creds'))
           "
           python3 youtube/yt_api_upload.py \
             --video "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
             --thumbnail "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
-            --title "${{ inputs.yt_title }}" \
-            --description "${{ inputs.yt_desc }}" \
-            --tags "${{ inputs.yt_tags }}" \
+            --title "$YT_TITLE" \
+            --description "$YT_DESC" \
+            --tags "$YT_TAGS" \
             --privacy public
       - name: Publish to Facebook Reels
         if: ${{ inputs.publish == 'true' }}
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_CAP: ${{ inputs.fb_caption }}
         run: |
           python3 facebook/fb_api_upload.py reel \
             --file "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
             --thumbnail "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
-            --caption "${{ inputs.fb_caption }}"
+            --caption "$FB_CAP"
       - name: Publish to Instagram Reels
         if: ${{ inputs.publish == 'true' }}
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IG_CAP: ${{ inputs.ig_caption }}
         run: |
           gh release upload cloud-staging \
             "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
@@ -117,4 +121,4 @@ jobs:
           python3 instagram/ig_api_upload.py reel \
             --url "$VID_URL" \
             --cover-url "$COV_URL" \
-            --caption "${{ inputs.ig_caption }}"
+            --caption "$IG_CAP"
