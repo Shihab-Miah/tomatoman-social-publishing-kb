@@ -43,7 +43,7 @@ jobs:
       - name: Install dependencies & Playwright Chromium
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
-          pip install playwright requests numpy scipy pillow
+          pip install playwright requests numpy scipy pillow edge-tts
           playwright install chromium
       - name: Download and unpack episode bundle
         run: |
@@ -51,6 +51,11 @@ jobs:
           curl -fSL "${{ inputs.bundle_url }}" -o /tmp/ep_bundle.tar.gz
           tar -xzf /tmp/ep_bundle.tar.gz -C /tmp/ep_work
           ls -la /tmp/ep_work
+      - name: Synthesize TTS if missing
+        run: |
+          if [ ! -f /tmp/ep_work/data/narration.wav ]; then
+            python3 /tmp/ep_work/tools/tts.py /tmp/ep_work
+          fi
       - name: Cloud Render Canvas + Encode MP4
         run: |
           python3 cloud_render/cloud_render.py \
