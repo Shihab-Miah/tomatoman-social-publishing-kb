@@ -31,3 +31,9 @@
 - **Thumbnails:** `Ep05_Thumbnail_Reels_9x16.jpg`, `Ep05_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep05_Thumbnail_YouTube_16x9.jpg` + `Ep05_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 9 (`p000`–`p065`, 100%) + Chapter 10 (`p000`–`p091`, 100%). Next = **Chapter 11 `p000`**.
 - **Ep 6+ Render Rule:** Use **GitHub Actions Cloud Render Pipeline** (headless Chromium + `ffmpeg` on `ubuntu-latest`) to avoid phone lag.
+
+
+### Episode 6 (Ch 11 + Ch 12)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep06_Buried_Alive_20s/TheGreatestEstateDeveloper_Ep06_English_V1.0.0_20261227.mp4` (`98.33 s` / `1m 38s`, `46.63 MB`, `1080×1920`, `30 fps`, rendered in GitHub Actions [Run #52052360898](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52052360898))
+- **Thumbnails:** `Ep06_Thumbnail_Reels_9x16.jpg`, `Ep06_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep06_Thumbnail_YouTube_16x9.jpg` + `Ep06_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Coverage:** Chapter 11 (`p000`–`p080`, 100%) + Chapter 12 (`p000`–`p093`, 100%). Next = **Chapter 13 `p000`**.

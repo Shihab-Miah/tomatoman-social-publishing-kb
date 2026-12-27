@@ -106,8 +106,15 @@ jobs:
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          gh release upload cloud-staging \
+            "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
+            "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
+            --clobber
+          VID_URL="https://github.com/${{ github.repository }}/releases/download/cloud-staging/${{ inputs.mp4_name }}"
+          COV_URL="https://github.com/${{ github.repository }}/releases/download/cloud-staging/${{ inputs.thumb_name }}"
           python3 instagram/ig_api_upload.py reel \
-            --file "/tmp/ep_work/renders/${{ inputs.mp4_name }}" \
-            --cover-file "/tmp/ep_work/thumbs/${{ inputs.thumb_name }}" \
+            --url "$VID_URL" \
+            --cover-url "$COV_URL" \
             --caption "${{ inputs.ig_caption }}"

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "both | fb_thumb_only"
+        description: "both | fb_thumb_only | ig_only"
         required: false
         default: "both"
       fb_video_id:
@@ -50,10 +50,10 @@ jobs:
             --video-id "${{ inputs.fb_video_id }}" \
             --file /tmp/cover.jpg
       - name: Download video for Facebook Reels
-        if: ${{ inputs.mode != 'fb_thumb_only' }}
+        if: ${{ inputs.mode == 'both' }}
         run: curl -fSL "${{ inputs.video_url }}" -o /tmp/reel.mp4 && ls -lh /tmp/reel.mp4
       - name: Publish Facebook Reel
-        if: ${{ inputs.mode != 'fb_thumb_only' }}
+        if: ${{ inputs.mode == 'both' }}
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -69,7 +69,7 @@ jobs:
               --caption "${{ inputs.fb_caption }}"
           fi
       - name: Publish Instagram Reel
-        if: ${{ inputs.mode != 'fb_thumb_only' }}
+        if: ${{ inputs.mode == 'both' || inputs.mode == 'ig_only' }}
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
