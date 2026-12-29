@@ -58,3 +58,9 @@
 - **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep10_Hippo_Drains_Lake/TheGreatestEstateDeveloper_Ep10_English_V1.0.0_20261229.mp4` (`87.83 s` / `1m 28s`, `42.71 MB` / `44,787,730 bytes`, `1080×1920`, `30 fps`, rendered in GitHub Actions [Run #52437910190](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52437910190))
 - **Thumbnails:** `Ep10_Thumbnail_Reels_9x16.jpg`, `Ep10_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep10_Thumbnail_YouTube_16x9.jpg` + `Ep10_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Coverage:** Chapter 19 (`p000`–`p076`, 100%) + Chapter 20 (`p000`–`p071`, 100%). Next = **Chapter 21 `p000`**.
+
+### Episode 11 (Ch 21 + Ch 22)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep11_He_Bankrupted_A_Viscount/Ep11_He_Bankrupted_A_Viscount.mp4` (`166.07 s` / `2m 46s`, `81,881,777 bytes` / `79 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.3 dB`, rendered in GitHub Actions [Run #52490852903](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52490852903))
+- **Thumbnails:** `Ep11_Thumbnail_Reels_9x16.jpg`, `Ep11_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep11_Thumbnail_YouTube_16x9.jpg` + `Ep11_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/IpHgB7VN6Ig`, Facebook `https://www.facebook.com/reel/29298830623132630/`, Instagram `https://www.instagram.com/reel/DhhxqKbzf37/`
+- **Coverage:** Chapter 21 (`p000`–`p079`, 100%) + Chapter 22 (`p000`–`p084`, 100%). Next = **Chapter 23 `p000`**.
