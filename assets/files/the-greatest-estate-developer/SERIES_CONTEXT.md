@@ -64,3 +64,9 @@
 - **Thumbnails:** `Ep11_Thumbnail_Reels_9x16.jpg`, `Ep11_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep11_Thumbnail_YouTube_16x9.jpg` + `Ep11_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/IpHgB7VN6Ig`, Facebook `https://www.facebook.com/reel/29298830623132630/`, Instagram `https://www.instagram.com/reel/DhhxqKbzf37/`
 - **Coverage:** Chapter 21 (`p000`–`p079`, 100%) + Chapter 22 (`p000`–`p084`, 100%). Next = **Chapter 23 `p000`**.
+
+### Episode 12 (Ch 23 + Ch 24)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep12_Lifetime_Debt_Trap/Ep12_Lifetime_Debt_Trap.mp4` (`141.00 s` / `2m 21s`, `72,958,268 bytes` / `70 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.5 dB`, rendered in GitHub Actions [Run #52523342384](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52523342384))
+- **Thumbnails:** `Ep12_Thumbnail_Reels_9x16.jpg`, `Ep12_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep12_Thumbnail_YouTube_16x9.jpg` + `Ep12_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/MFv3oy6kiXg`, Facebook `https://www.facebook.com/reel/1012909068205444/`, Instagram `https://www.instagram.com/reel/DhiHluVgtH2/`
+- **Coverage:** Chapter 23 (`p000`–`p084`, 100%) + Chapter 24 (`p000`–`p087`, 100%). Next = **Chapter 25 `p000`**.
