@@ -1,0 +1,36 @@
+name: Publish Facebook Reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_url:
+        description: "Public HTTPS URL of MP4"
+        required: true
+      thumb_url:
+        description: "Public HTTPS URL of 9:16 thumbnail JPG"
+        required: true
+      caption:
+        description: "Facebook Reels caption"
+        required: true
+
+jobs:
+  publish-fb:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish Facebook Reel
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_CAP: ${{ inputs.caption }}
+        run: |
+          curl -sSL -o /tmp/video.mp4 "${{ inputs.video_url }}"
+          curl -sSL -o /tmp/thumb.jpg "${{ inputs.thumb_url }}"
+          python3 facebook/fb_api_upload.py reel \
+            --file /tmp/video.mp4 \
+            --thumbnail /tmp/thumb.jpg \
+            --caption "$FB_CAP"
