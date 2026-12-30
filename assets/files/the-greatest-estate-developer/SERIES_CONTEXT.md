@@ -76,3 +76,9 @@
 - **Thumbnails:** `Ep13_Thumbnail_Reels_9x16.jpg`, `Ep13_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep13_Thumbnail_YouTube_16x9.jpg` + `Ep13_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/t-0ZIcuK1as`, Facebook `https://www.facebook.com/reel/2247476232646343/`, Instagram `https://www.instagram.com/reel/Dhj0nPSCjFX/`
 - **Coverage:** Chapter 25 (`p000`–`p089`, 100%) + Chapter 26 (`p000`–`p087`, 100%). Next = **Chapter 27 `p000`**.
+
+### Episode 14 (Ch 27 + Ch 28)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep14_Volcano_Diaper/Ep14_Volcano_Diaper.mp4` (`159.43 s` / `2m 39s`, `96,093,361 bytes` / `92 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.4 dB`, rendered in GitHub Actions [Run #52776048286](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52776048286))
+- **Thumbnails:** `Ep14_Thumbnail_Reels_9x16.jpg`, `Ep14_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep14_Thumbnail_YouTube_16x9.jpg` + `Ep14_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/9XC0tcXFowg`, Facebook `https://www.facebook.com/reel/1929760011794145/`, Instagram `https://www.instagram.com/reel/Dhk8OZLB17_/`
+- **Coverage:** Chapter 27 (`p000`–`p091`, 100%) + Chapter 28 (`p000`–`p083`, 100%). Next = **Chapter 29 `p000`**.
