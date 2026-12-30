@@ -70,3 +70,9 @@
 - **Thumbnails:** `Ep12_Thumbnail_Reels_9x16.jpg`, `Ep12_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep12_Thumbnail_YouTube_16x9.jpg` + `Ep12_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/MFv3oy6kiXg`, Facebook `https://www.facebook.com/reel/1012909068205444/`, Instagram `https://www.instagram.com/reel/DhiHluVgtH2/`
 - **Coverage:** Chapter 23 (`p000`–`p084`, 100%) + Chapter 24 (`p000`–`p087`, 100%). Next = **Chapter 25 `p000`**.
+
+### Episode 13 (Ch 25 + Ch 26)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep13_Volcanic_Upgrade/Ep13_Volcanic_Upgrade.mp4` (`159.50 s` / `2m 40s`, `75,019,864 bytes` / `72 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.6 dB`, rendered in GitHub Actions [Run #52680259057](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52680259057))
+- **Thumbnails:** `Ep13_Thumbnail_Reels_9x16.jpg`, `Ep13_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep13_Thumbnail_YouTube_16x9.jpg` + `Ep13_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/t-0ZIcuK1as`, Facebook `https://www.facebook.com/reel/2247476232646343/`, Instagram `https://www.instagram.com/reel/Dhj0nPSCjFX/`
+- **Coverage:** Chapter 25 (`p000`–`p089`, 100%) + Chapter 26 (`p000`–`p087`, 100%). Next = **Chapter 27 `p000`**.
