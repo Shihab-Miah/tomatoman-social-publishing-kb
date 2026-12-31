@@ -88,3 +88,9 @@
 - **Thumbnails:** `Ep15_Thumbnail_Reels_9x16.jpg`, `Ep15_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep15_Thumbnail_YouTube_16x9.jpg` + `Ep15_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/S8JlaN8By5I`, Facebook `https://www.facebook.com/reel/1035410339646199/`, Instagram `https://www.instagram.com/reel/DhmSr7hKqN7/`
 - **Coverage:** Chapter 29 (`p000`–`p104`, 100%) + Chapter 30 (`p000`–`p104`, 100%). Next = **Chapter 31 `p000`**.
+
+### Episode 16 (Ch 31 + Ch 32)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep16_His_Heart_Stopped/Ep16_His_Heart_Stopped.mp4` (`141.53 s` / `2m 22s`, `74,532,100 bytes` / `72 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.7 dB`, rendered in GitHub Actions [Run #52942821680](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52942821680))
+- **Thumbnails:** `Ep16_Thumbnail_Reels_9x16.jpg`, `Ep16_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep16_Thumbnail_YouTube_16x9.jpg` + `Ep16_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/eQamRf2gI88`, Facebook `https://www.facebook.com/reel/1498276915086474/`, Instagram `https://www.instagram.com/reel/Dhm9Fhcg5dy/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725406011099548949`
+- **Coverage:** Chapter 31 (`p000`–`p089`, 100%) + Chapter 32 (`p000`–`p104`, 100%). Next = **Chapter 33 `p000`**.
