@@ -94,3 +94,9 @@
 - **Thumbnails:** `Ep16_Thumbnail_Reels_9x16.jpg`, `Ep16_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep16_Thumbnail_YouTube_16x9.jpg` + `Ep16_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/eQamRf2gI88`, Facebook `https://www.facebook.com/reel/1498276915086474/`, Instagram `https://www.instagram.com/reel/Dhm9Fhcg5dy/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725406011099548949`
 - **Coverage:** Chapter 31 (`p000`–`p089`, 100%) + Chapter 32 (`p000`–`p104`, 100%). Next = **Chapter 33 `p000`**.
+
+### Episode 17 (Ch 33 + Ch 34)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep17_Summoned_By_Empress/Ep17_Summoned_By_Empress.mp4` (`140.37 s` / `2m 20s`, `76,244,684 bytes` / `73 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.9 dB`, rendered in GitHub Actions [Run #52976631688](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52976631688))
+- **Thumbnails:** `Ep17_Thumbnail_Reels_9x16.jpg`, `Ep17_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep17_Thumbnail_YouTube_16x9.jpg` + `Ep17_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/9SG1CmYXV7o`, Facebook `https://www.facebook.com/reel/2227161191520435/`, Instagram `https://www.instagram.com/reel/DhnY8kdBxJB/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725467839796120852`
+- **Coverage:** Chapter 33 (`p000`–`p096`, 100%) + Chapter 34 (`p000`–`p090`, 100%). Next = **Chapter 35 `p000`**.
