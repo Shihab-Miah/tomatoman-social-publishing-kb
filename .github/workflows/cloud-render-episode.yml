@@ -30,6 +30,14 @@ on:
       ig_caption:
         description: "Instagram Reels caption"
         required: true
+      tiktok_caption:
+        description: "TikTok caption (optional; publishes to TikTok via Rizamo when set)"
+        required: false
+        default: ""
+      tiktok_thumb_name:
+        description: "TikTok 9:16 thumbnail filename inside thumbs/ (optional)"
+        required: false
+        default: ""
       publish:
         description: "true to publish YT+FB+IG immediately"
         required: false
@@ -125,3 +133,20 @@ jobs:
             --url "$VID_URL" \
             --cover-url "$COV_URL" \
             --caption "$IG_CAP"
+      - name: Publish to TikTok via Rizamo
+        if: ${{ inputs.publish == 'true' && inputs.tiktok_caption != '' }}
+        env:
+          RIZAMO_API_KEY: ${{ secrets.RIZAMO_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TT_CAP: ${{ inputs.tiktok_caption }}
+          TT_THUMB: ${{ inputs.tiktok_thumb_name != '' && inputs.tiktok_thumb_name || inputs.thumb_name }}
+        run: |
+          if [ -f "/tmp/ep_work/thumbs/$TT_THUMB" ] && [ "$TT_THUMB" != "${{ inputs.thumb_name }}" ]; then
+            gh release upload cloud-staging "/tmp/ep_work/thumbs/$TT_THUMB" --clobber
+          fi
+          VID_URL="https://github.com/${{ github.repository }}/releases/download/cloud-staging/${{ inputs.mp4_name }}"
+          COV_URL="https://github.com/${{ github.repository }}/releases/download/cloud-staging/$TT_THUMB"
+          python3 tiktok/rizamo_upload.py \
+            --video-url "$VID_URL" \
+            --cover-url "$COV_URL" \
+            --caption "$TT_CAP"
