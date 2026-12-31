@@ -39,10 +39,43 @@ def api_call(method: str, path: str, api_key: str, body: dict | None = None) -> 
         raise RuntimeError(f"Rizamo {method} {path} -> HTTP {e.code}: {err_body}") from e
 
 
-def import_media(url: str, profile_id: str, api_key: str) -> str:
-    res = api_call("POST", "/media", api_key, {"url": url, "profileId": profile_id})
-    med_id = res["id"]
-    for _ in range(30):
+def upload_file(file_path: Path, content_type: str, profile_id: str, api_key: str) -> str:
+    size = file_path.stat().st_size
+    init = api_call("POST", "/media", api_key, {
+        "contentType": content_type,
+        "size": size,
+        "profileId": profile_id,
+    })
+    med_id = init["media"]["id"]
+    parts = init["upload"]["parts"]
+    complete_info = init["upload"].get("complete")
+
+    etags = []
+    with open(file_path, "rb") as f:
+        for idx, part in enumerate(parts, start=1):
+            chunk = f.read(part["size"])
+            req = urllib.request.Request(
+                part["url"],
+                data=chunk,
+                headers=part.get("headers") or {"content-type": content_type},
+                method=part.get("method", "PUT"),
+            )
+            with urllib.request.urlopen(req, timeout=300) as r:
+                etag = r.headers.get("ETag", "").strip('"')
+                etags.append({"partNumber": part.get("partNumber", idx), "etag": etag})
+
+    if complete_info:
+        comp_url = complete_info["url"] if isinstance(complete_info, dict) else complete_info
+        comp_method = complete_info.get("method", "POST") if isinstance(complete_info, dict) else "POST"
+        req = urllib.request.Request(
+            comp_url,
+            data=json.dumps({"parts": etags}).encode("utf-8"),
+            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+            method=comp_method,
+        )
+        urllib.request.urlopen(req, timeout=60).read()
+
+    for _ in range(45):
         st = api_call("GET", f"/media/{med_id}", api_key)
         if st.get("status") == "ready":
             return med_id
@@ -54,8 +87,8 @@ def import_media(url: str, profile_id: str, api_key: str) -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--video-url", required=True, help="Public HTTPS URL of MP4")
-    ap.add_argument("--cover-url", default="", help="Public HTTPS URL of TikTok 9:16 cover JPG")
+    ap.add_argument("--video-file", required=True, help="Local path to MP4")
+    ap.add_argument("--cover-file", default="", help="Local path to TikTok 9:16 cover JPG")
     ap.add_argument("--caption", required=True, help="TikTok caption + hashtags")
     ap.add_argument("--profile-id", default=os.environ.get("RIZAMO_PROFILE_ID", DEFAULT_PROFILE_ID))
     ap.add_argument("--account-id", default=os.environ.get("RIZAMO_TIKTOK_ACCOUNT_ID", DEFAULT_ACCOUNT_ID))
@@ -63,7 +96,7 @@ def main():
     args = ap.parse_args()
 
     api_key = load_api_key()
-    vid_id = import_media(args.video_url, args.profile_id, api_key)
+    vid_id = upload_file(Path(args.video_file), "video/mp4", args.profile_id, api_key)
     print(f"MEDIA_VIDEO_READY id={vid_id}")
 
     tiktok_opts = {
@@ -75,8 +108,8 @@ def main():
         "isAiGenerated": False,
         "consent": True,
     }
-    if args.cover_url:
-        cov_id = import_media(args.cover_url, args.profile_id, api_key)
+    if args.cover_file:
+        cov_id = upload_file(Path(args.cover_file), "image/jpeg", args.profile_id, api_key)
         print(f"MEDIA_COVER_READY id={cov_id}")
         tiktok_opts["coverMediaId"] = cov_id
 
@@ -100,8 +133,7 @@ def main():
     pub = api_call("POST", f"/posts/{post_id}/publish", api_key, {})
     print("TIKTOK_PUBLISH_TRIGGERED:", json.dumps(pub)[:400])
 
-    # Poll post status briefly for confirmation
-    for _ in range(24):
+    for _ in range(30):
         st = api_call("GET", f"/posts/{post_id}", api_key)
         targets = st.get("targets", [])
         t0 = targets[0] if targets else {}
