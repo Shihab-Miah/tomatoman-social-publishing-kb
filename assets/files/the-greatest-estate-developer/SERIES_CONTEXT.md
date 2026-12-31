@@ -82,3 +82,9 @@
 - **Thumbnails:** `Ep14_Thumbnail_Reels_9x16.jpg`, `Ep14_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep14_Thumbnail_YouTube_16x9.jpg` + `Ep14_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/9XC0tcXFowg`, Facebook `https://www.facebook.com/reel/1929760011794145/`, Instagram `https://www.instagram.com/reel/Dhk8OZLB17_/`
 - **Coverage:** Chapter 27 (`p000`–`p091`, 100%) + Chapter 28 (`p000`–`p083`, 100%). Next = **Chapter 29 `p000`**.
+
+### Episode 15 (Ch 29 + Ch 30)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep15_Shovel_Vs_Sea_Monster/Ep15_Shovel_Vs_Sea_Monster.mp4` (`148.47 s` / `2m 28s`, `88,828,841 bytes` / `85 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.6 dB`, rendered in GitHub Actions [Run #52895213371](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/52895213371))
+- **Thumbnails:** `Ep15_Thumbnail_Reels_9x16.jpg`, `Ep15_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep15_Thumbnail_YouTube_16x9.jpg` + `Ep15_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/S8JlaN8By5I`, Facebook `https://www.facebook.com/reel/1035410339646199/`, Instagram `https://www.instagram.com/reel/DhmSr7hKqN7/`
+- **Coverage:** Chapter 29 (`p000`–`p104`, 100%) + Chapter 30 (`p000`–`p104`, 100%). Next = **Chapter 31 `p000`**.
