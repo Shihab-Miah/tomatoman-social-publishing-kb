@@ -106,3 +106,10 @@
 - **Thumbnails:** `Ep18_Thumbnail_Reels_9x16.jpg`, `Ep18_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep18_Thumbnail_YouTube_16x9.jpg` + `Ep18_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/ylGqr8-rR5o`, Facebook `https://www.facebook.com/reel/1176744898660224/`, Instagram `https://www.instagram.com/reel/Dho54A3Rkkr/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725686188207574290`
 - **Coverage:** Chapter 35 (`p000`–`p092`, 100%) + Chapter 36 (`p000`–`p094`, 100%). Next = **Chapter 37 `p000`**.
+
+
+### Episode 19 (Ch 37 + Ch 38)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep19_Scammed_A_Queen_Slapped_Nobles/Ep19_Scammed_A_Queen_Slapped_Nobles.mp4` (`142.83 s` / `2m 23s`, `83,410,180 bytes` / `80 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.5 dB`, rendered in GitHub Actions [Run #53111631992](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/53111631992))
+- **Thumbnails:** `Ep19_Thumbnail_Reels_9x16.jpg`, `Ep19_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep19_Thumbnail_YouTube_16x9.jpg` + `Ep19_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/uHF_Lv489r4`, Facebook `https://www.facebook.com/reel/1207596421658942/`, Instagram `https://www.instagram.com/reel/DhpW5beCM6a/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725751481436998918`
+- **Coverage:** Chapter 37 (`p000`–`p087`, 100%) + Chapter 38 (`p000`–`p081`, 100%). Next = **Chapter 39 `p000`**.
