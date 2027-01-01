@@ -113,3 +113,10 @@
 - **Thumbnails:** `Ep19_Thumbnail_Reels_9x16.jpg`, `Ep19_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep19_Thumbnail_YouTube_16x9.jpg` + `Ep19_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/uHF_Lv489r4`, Facebook `https://www.facebook.com/reel/1207596421658942/`, Instagram `https://www.instagram.com/reel/DhpW5beCM6a/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725751481436998918`
 - **Coverage:** Chapter 37 (`p000`–`p087`, 100%) + Chapter 38 (`p000`–`p081`, 100%). Next = **Chapter 39 `p000`**.
+
+
+### Episode 20 (Ch 39 + Ch 40)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep20_Made_Dean_Kneel/Ep20_Made_Dean_Kneel.mp4` (`145.30 s` / `2m 25s`, `79,784,720 bytes` / `77 MiB`, `1080×1920`, `30 fps`, `mean_volume: -17.3 dB`, rendered in GitHub Actions [Run #53142805910](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/53142805910))
+- **Thumbnails:** `Ep20_Thumbnail_Reels_9x16.jpg`, `Ep20_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep20_Thumbnail_YouTube_16x9.jpg` + `Ep20_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/MCYYCeg5bf8`, Facebook `https://www.facebook.com/reel/1914065242961104/`, Instagram `https://www.instagram.com/reel/Dhp4uHxg0F9/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725827625637203221`
+- **Coverage:** Chapter 39 (`p000`–`p090`, 100%) + Chapter 40 (`p000`–`p086`, 100%). Next = **Chapter 41 `p000`**.
