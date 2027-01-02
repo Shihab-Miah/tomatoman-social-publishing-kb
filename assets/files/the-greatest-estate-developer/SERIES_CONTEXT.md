@@ -127,3 +127,10 @@
 - **Thumbnails:** `Ep21_Thumbnail_Reels_9x16.jpg`, `Ep21_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep21_Thumbnail_YouTube_16x9.jpg` + `Ep21_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/IT6V9wkSjIo`, Facebook `https://www.facebook.com/reel/1920013775799078/`, Instagram `https://www.instagram.com/reel/DhrnhodNPlJ/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726076918642134324`
 - **Coverage:** Chapter 41 (`p000`–`p096`, 100%) + Chapter 42 (`p000`–`p092`, 100%). Next = **Chapter 43 `p000`**.
+
+### Episode 22 (Ch 43 + Ch 44)
+- **Universal Safe Zone (Ep 22–25):** `CAP = { y: 1130, x: 504, size: 100, maxW: 760 }` in `src/core/captions.js` (strict intersection of TikTok, YT Shorts, and IG/FB Reels safe zones). Season 1 finishes at **Ep 25** (include **Solo Farming In The Tower** teaser + subscribe/follow CTA across YT/FB/IG/TikTok in Ep 25).
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep22_Palace_Ambush_Mana_Blast/Ep22_Palace_Ambush_Mana_Blast.mp4` (`113.30 s` / `1m 53s`, `82,291,746 bytes` / `79 MiB`, `1080×1920`, `30 fps`, rendered in GitHub Actions [Run #53274063838](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/53274063838))
+- **Thumbnails:** `Ep22_Thumbnail_Reels_9x16.jpg`, `Ep22_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep22_Thumbnail_YouTube_16x9.jpg` + `Ep22_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/yMXz9FBwPI8`, Facebook `https://www.facebook.com/reel/2720046475121892/`, Instagram `https://www.instagram.com/reel/DhsAp3GNEtA/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726132839900957972`
+- **Coverage:** Chapter 43 (`p000`–`p012`, 100%) + Chapter 44 (`p000`–`p014`, 100%). Next = **Chapter 45 `p000`**.
