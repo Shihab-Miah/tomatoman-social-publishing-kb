@@ -120,3 +120,10 @@
 - **Thumbnails:** `Ep20_Thumbnail_Reels_9x16.jpg`, `Ep20_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep20_Thumbnail_YouTube_16x9.jpg` + `Ep20_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/MCYYCeg5bf8`, Facebook `https://www.facebook.com/reel/1914065242961104/`, Instagram `https://www.instagram.com/reel/Dhp4uHxg0F9/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7725827625637203221`
 - **Coverage:** Chapter 39 (`p000`–`p090`, 100%) + Chapter 40 (`p000`–`p086`, 100%). Next = **Chapter 41 `p000`**.
+
+
+### Episode 21 (Ch 41 + Ch 42)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep21_Almost_Executed_Purged_Academy/Ep21_Almost_Executed_Purged_Academy.mp4` (`120.30 s` / `2m 00s`, `68,996,995 bytes` / `66 MiB`, `1080×1920`, `30 fps`, `mean_volume: -16.8 dB`, rendered in GitHub Actions [Run #53253123070](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/53253123070))
+- **Thumbnails:** `Ep21_Thumbnail_Reels_9x16.jpg`, `Ep21_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep21_Thumbnail_YouTube_16x9.jpg` + `Ep21_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/IT6V9wkSjIo`, Facebook `https://www.facebook.com/reel/1920013775799078/`, Instagram `https://www.instagram.com/reel/DhrnhodNPlJ/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726076918642134324`
+- **Coverage:** Chapter 41 (`p000`–`p096`, 100%) + Chapter 42 (`p000`–`p092`, 100%). Next = **Chapter 43 `p000`**.
