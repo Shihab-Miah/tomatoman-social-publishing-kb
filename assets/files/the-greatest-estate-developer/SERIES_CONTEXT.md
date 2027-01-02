@@ -134,3 +134,9 @@
 - **Thumbnails:** `Ep22_Thumbnail_Reels_9x16.jpg`, `Ep22_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep22_Thumbnail_YouTube_16x9.jpg` + `Ep22_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/yMXz9FBwPI8`, Facebook `https://www.facebook.com/reel/2720046475121892/`, Instagram `https://www.instagram.com/reel/DhsAp3GNEtA/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726132839900957972`
 - **Coverage:** Chapter 43 (`p000`–`p012`, 100%) + Chapter 44 (`p000`–`p014`, 100%). Next = **Chapter 45 `p000`**.
+
+### Episode 23 (Ch 45 + Ch 46)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep23_Emerald_Sword_Master/Ep23_Emerald_Sword_Master.mp4` (`96.30 s` / `1m 36s`, `1080×1920`, `30 fps`, rendered in GitHub Actions [Run #53303785845](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/53303785845) in `6m 44s`)
+- **Thumbnails:** `Ep23_Thumbnail_Reels_9x16.jpg`, `Ep23_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep23_Thumbnail_YouTube_16x9.jpg` + `Ep23_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/5T66CiZ_C-8`, Facebook `https://www.facebook.com/reel/2274265043473690/`, Instagram `https://www.instagram.com/reel/DhsfbHtun4j/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726202883187674389`
+- **Coverage:** Chapter 45 (`p000`–`p014`, 100%) + Chapter 46 (`p000`–`p012`, 100%). Next = **Chapter 47 `p000`**.
