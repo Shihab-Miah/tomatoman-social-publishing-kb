@@ -32,7 +32,9 @@ def main():
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
             page = browser.new_page(viewport={"width": 1080, "height": 1920})
-            page.goto(f"http://127.0.0.1:{args.port}/index.html", wait_until="networkidle")
+            page.on("pageerror", lambda err: print(f"PAGE_ERROR: {err}", flush=True))
+            page.on("console", lambda msg: print(f"CONSOLE_{msg.type}: {msg.text}", flush=True) if msg.type == "error" else None)
+            page.goto(f"http://127.0.0.1:{args.port}/index.html", wait_until="domcontentloaded", timeout=60000)
             page.wait_for_function("() => window.OP && (OP.ready || OP.error)", timeout=60000)
             err = page.evaluate("() => OP.error || null")
             if err:
