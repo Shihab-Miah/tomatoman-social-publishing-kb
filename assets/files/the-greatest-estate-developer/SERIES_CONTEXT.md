@@ -140,3 +140,9 @@
 - **Thumbnails:** `Ep23_Thumbnail_Reels_9x16.jpg`, `Ep23_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep23_Thumbnail_YouTube_16x9.jpg` + `Ep23_SEO_Facebook_IG_YouTube_TikTok.txt`
 - **Published:** YouTube `https://youtu.be/5T66CiZ_C-8`, Facebook `https://www.facebook.com/reel/2274265043473690/`, Instagram `https://www.instagram.com/reel/DhsfbHtun4j/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726202883187674389`
 - **Coverage:** Chapter 45 (`p000`–`p014`, 100%) + Chapter 46 (`p000`–`p012`, 100%). Next = **Chapter 47 `p000`**.
+
+### Episode 24 (Ch 47 + Ch 48)
+- **Output:** `/sdcard/Download/the-greatest-estate-developer/Ep24_Grand_Spoiler_Frenzy/Ep24_Grand_Spoiler_Frenzy.mp4` (`85.47 s` / `1m 25s`, `1080×1920`, `30 fps`, rendered in GitHub Actions [Run #53325501355](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb/actions/runs/53325501355) in `7m 0s`)
+- **Thumbnails:** `Ep24_Thumbnail_Reels_9x16.jpg`, `Ep24_Thumbnail_TikTok_9x16.jpg` (3:4-safe), `Ep24_Thumbnail_YouTube_16x9.jpg` + `Ep24_SEO_Facebook_IG_YouTube_TikTok.txt`
+- **Published:** YouTube `https://youtu.be/CzxaQTREeX0`, Facebook `https://www.facebook.com/reel/4614620725461029/`, Instagram `https://www.instagram.com/reel/Dhs01bki03e/`, TikTok `https://www.tiktok.com/@tomatoman956/video/7726251069365390600`
+- **Coverage:** Chapter 47 (`p000`–`p011`, 100%) + Chapter 48 (`p000`–`p012`, 100%). Next = **Chapter 49 `p000`** (Season 1 Finale Ep 25).
