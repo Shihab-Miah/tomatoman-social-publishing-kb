@@ -4,14 +4,20 @@ on:
   workflow_dispatch:
     inputs:
       video_url:
-        description: "Public HTTPS URL of MP4"
-        required: true
+        description: "Public HTTPS URL of MP4 (leave empty when only setting thumbnail via video_id)"
+        required: false
+        default: ""
       thumb_url:
         description: "Public HTTPS URL of 9:16 thumbnail JPG"
         required: true
       caption:
         description: "Facebook Reels caption"
-        required: true
+        required: false
+        default: ""
+      video_id:
+        description: "Optional existing FB video/Reel ID to attach thumbnail to"
+        required: false
+        default: ""
 
 jobs:
   publish-fb:
@@ -27,10 +33,17 @@ jobs:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_CAP: ${{ inputs.caption }}
+          FB_VID: ${{ inputs.video_id }}
         run: |
-          curl -sSL -o /tmp/video.mp4 "${{ inputs.video_url }}"
           curl -sSL -o /tmp/thumb.jpg "${{ inputs.thumb_url }}"
-          python3 facebook/fb_api_upload.py reel \
-            --file /tmp/video.mp4 \
-            --thumbnail /tmp/thumb.jpg \
-            --caption "$FB_CAP"
+          if [ -n "$FB_VID" ]; then
+            python3 facebook/fb_api_upload.py thumb \
+              --video-id "$FB_VID" \
+              --file /tmp/thumb.jpg
+          else
+            curl -sSL -o /tmp/video.mp4 "${{ inputs.video_url }}"
+            python3 facebook/fb_api_upload.py reel \
+              --file /tmp/video.mp4 \
+              --thumbnail /tmp/thumb.jpg \
+              --caption "$FB_CAP"
+          fi
